@@ -1,0 +1,753 @@
+{
+  "experiment": "ACS-011",
+  "title": "Recurrence-Aware Adaptive Computation Selection",
+  "configuration": {
+    "size": 30,
+    "requests_per_workload": 12,
+    "repeats": 3,
+    "base_seeds": [
+      42,
+      43,
+      44
+    ],
+    "computations": [
+      "cheap",
+      "medium",
+      "expensive"
+    ],
+    "scenarios": [
+      "repeated",
+      "slight_change",
+      "unique",
+      "drift"
+    ],
+    "strategies": [
+      "always_recompute",
+      "exact_cache",
+      "ca_acs_v4_persistent",
+      "ca_acs_v4_session",
+      "ca_acs_v5_persistent",
+      "ca_acs_v5_session",
+      "ca_acs_v6_recurrence_aware"
+    ],
+    "strategy_runs": 756,
+    "expected_requests": 9072,
+    "seed_policy": {
+      "repeated": "same base seed across repeats",
+      "drift": "same base seed across repeats",
+      "slight_change": "base_seed + repeat * 1000003",
+      "unique": "base_seed + repeat * 1000003"
+    },
+    "persistent_database_scope": "per computation, scenario and base seed; shared across repeats for v5 persistent and ACS-011"
+  },
+  "execution": {
+    "completed_strategy_runs": 756,
+    "correct_requests": 9072,
+    "total_requests": 9072,
+    "all_correct": true
+  },
+  "aggregation": {
+    "cheap": {
+      "drift": {
+        "always_recompute": {
+          "requests": 108,
+          "mean": 3492.5925925925926,
+          "median": 2700.0,
+          "stdev": 2369.735333764965,
+          "min": 2000,
+          "max": 15100
+        },
+        "ca_acs_v4_persistent": {
+          "requests": 108,
+          "mean": 711250,
+          "median": 746000.0,
+          "stdev": 757082.4814013727,
+          "min": 10100,
+          "max": 3065700
+        },
+        "ca_acs_v4_session": {
+          "requests": 108,
+          "mean": 20286.11111111111,
+          "median": 16000.0,
+          "stdev": 14573.016021062893,
+          "min": 8200,
+          "max": 80400
+        },
+        "ca_acs_v5_persistent": {
+          "requests": 108,
+          "mean": 21910.185185185186,
+          "median": 17900.0,
+          "stdev": 15853.352131242202,
+          "min": 9100,
+          "max": 81600
+        },
+        "ca_acs_v5_session": {
+          "requests": 108,
+          "mean": 24353.703703703704,
+          "median": 17050.0,
+          "stdev": 19946.48178719969,
+          "min": 9100,
+          "max": 110300
+        },
+        "ca_acs_v6_recurrence_aware": {
+          "requests": 108,
+          "mean": 22175,
+          "median": 15700.0,
+          "stdev": 22833.465049532544,
+          "min": 9100,
+          "max": 193500
+        },
+        "exact_cache": {
+          "requests": 108,
+          "mean": 5632634.259259259,
+          "median": 7797000.0,
+          "stdev": 3751526.477680861,
+          "min": 759100,
+          "max": 11689500
+        }
+      },
+      "repeated": {
+        "always_recompute": {
+          "requests": 108,
+          "mean": 3546.296296296296,
+          "median": 2900.0,
+          "stdev": 2145.2153204751053,
+          "min": 2000,
+          "max": 12200
+        },
+        "ca_acs_v4_persistent": {
+          "requests": 108,
+          "mean": 252433.33333333334,
+          "median": 14700.0,
+          "stdev": 785545.9989386988,
+          "min": 8500,
+          "max": 3428500
+        },
+        "ca_acs_v4_session": {
+          "requests": 108,
+          "mean": 19363.88888888889,
+          "median": 13550.0,
+          "stdev": 17349.38636278266,
+          "min": 9000,
+          "max": 93200
+        },
+        "ca_acs_v5_persistent": {
+          "requests": 108,
+          "mean": 19914.814814814814,
+          "median": 14000.0,
+          "stdev": 18420.19825364819,
+          "min": 9100,
+          "max": 102100
+        },
+        "ca_acs_v5_session": {
+          "requests": 108,
+          "mean": 20729.62962962963,
+          "median": 13100.0,
+          "stdev": 20894.891649822104,
+          "min": 8800,
+          "max": 117900
+        },
+        "ca_acs_v6_recurrence_aware": {
+          "requests": 108,
+          "mean": 18909.25925925926,
+          "median": 13000.0,
+          "stdev": 17562.127567006795,
+          "min": 8800,
+          "max": 82800
+        },
+        "exact_cache": {
+          "requests": 108,
+          "mean": 1919844.4444444445,
+          "median": 957250.0,
+          "stdev": 2519627.1353483633,
+          "min": 708500,
+          "max": 11102200
+        }
+      },
+      "slight_change": {
+        "always_recompute": {
+          "requests": 108,
+          "mean": 6867.592592592592,
+          "median": 3650.0,
+          "stdev": 29909.495346916745,
+          "min": 2000,
+          "max": 313900
+        },
+        "ca_acs_v4_persistent": {
+          "requests": 108,
+          "mean": 1118221.2962962964,
+          "median": 891300.0,
+          "stdev": 617194.228513564,
+          "min": 699700,
+          "max": 3758600
+        },
+        "ca_acs_v4_session": {
+          "requests": 108,
+          "mean": 21827.777777777777,
+          "median": 17450.0,
+          "stdev": 15161.484856469682,
+          "min": 11400,
+          "max": 85700
+        },
+        "ca_acs_v5_persistent": {
+          "requests": 108,
+          "mean": 27555.555555555555,
+          "median": 20750.0,
+          "stdev": 19131.641029287588,
+          "min": 12800,
+          "max": 119900
+        },
+        "ca_acs_v5_session": {
+          "requests": 108,
+          "mean": 27973.14814814815,
+          "median": 18450.0,
+          "stdev": 33275.63899828525,
+          "min": 12400,
+          "max": 290300
+        },
+        "ca_acs_v6_recurrence_aware": {
+          "requests": 108,
+          "mean": 24699.074074074073,
+          "median": 20150.0,
+          "stdev": 15016.753854642166,
+          "min": 14300,
+          "max": 84300
+        },
+        "exact_cache": {
+          "requests": 108,
+          "mean": 9370754.629629629,
+          "median": 9151350.0,
+          "stdev": 971397.8904481682,
+          "min": 7880800,
+          "max": 15216100
+        }
+      },
+      "unique": {
+        "always_recompute": {
+          "requests": 108,
+          "mean": 3764.814814814815,
+          "median": 3000.0,
+          "stdev": 2150.4320285261706,
+          "min": 2200,
+          "max": 12600
+        },
+        "ca_acs_v4_persistent": {
+          "requests": 108,
+          "mean": 1019642.5925925926,
+          "median": 853700.0,
+          "stdev": 505452.878120891,
+          "min": 692100,
+          "max": 3067600
+        },
+        "ca_acs_v4_session": {
+          "requests": 108,
+          "mean": 21133.333333333332,
+          "median": 16150.0,
+          "stdev": 14452.532682356385,
+          "min": 11100,
+          "max": 89000
+        },
+        "ca_acs_v5_persistent": {
+          "requests": 108,
+          "mean": 22407.40740740741,
+          "median": 16950.0,
+          "stdev": 15594.281864212451,
+          "min": 12000,
+          "max": 89400
+        },
+        "ca_acs_v5_session": {
+          "requests": 108,
+          "mean": 23808.333333333332,
+          "median": 19050.0,
+          "stdev": 18189.15731762287,
+          "min": 12200,
+          "max": 98100
+        },
+        "ca_acs_v6_recurrence_aware": {
+          "requests": 108,
+          "mean": 23065.74074074074,
+          "median": 17550.0,
+          "stdev": 14364.944102652937,
+          "min": 13300,
+          "max": 83000
+        },
+        "exact_cache": {
+          "requests": 108,
+          "mean": 9147296.296296297,
+          "median": 8866800.0,
+          "stdev": 1116071.5624499707,
+          "min": 7859200,
+          "max": 16920000
+        }
+      }
+    },
+    "expensive": {
+      "drift": {
+        "always_recompute": {
+          "requests": 108,
+          "mean": 15502000,
+          "median": 14761100.0,
+          "stdev": 1683184.7285073537,
+          "min": 13953300,
+          "max": 23350900
+        },
+        "ca_acs_v4_persistent": {
+          "requests": 108,
+          "mean": 10895991.666666666,
+          "median": 15610400.0,
+          "stdev": 8409723.57455328,
+          "min": 9600,
+          "max": 23530400
+        },
+        "ca_acs_v4_session": {
+          "requests": 108,
+          "mean": 9142307.407407407,
+          "median": 14595150.0,
+          "stdev": 7812687.902939018,
+          "min": 8900,
+          "max": 19946900
+        },
+        "ca_acs_v5_persistent": {
+          "requests": 108,
+          "mean": 9388294.444444444,
+          "median": 15428250.0,
+          "stdev": 8541919.310794171,
+          "min": 9400,
+          "max": 24227300
+        },
+        "ca_acs_v5_session": {
+          "requests": 108,
+          "mean": 9267065.74074074,
+          "median": 14618650.0,
+          "stdev": 7925427.91446115,
+          "min": 9400,
+          "max": 19681000
+        },
+        "ca_acs_v6_recurrence_aware": {
+          "requests": 108,
+          "mean": 8685069.444444444,
+          "median": 14538400.0,
+          "stdev": 7872465.237651393,
+          "min": 9100,
+          "max": 19877600
+        },
+        "exact_cache": {
+          "requests": 108,
+          "mean": 15136760.185185185,
+          "median": 23102900.0,
+          "stdev": 11880051.836531704,
+          "min": 692900,
+          "max": 43185200
+        }
+      },
+      "repeated": {
+        "always_recompute": {
+          "requests": 108,
+          "mean": 15062560.185185185,
+          "median": 14492300.0,
+          "stdev": 1485428.8199217662,
+          "min": 13841100,
+          "max": 20504000
+        },
+        "ca_acs_v4_persistent": {
+          "requests": 108,
+          "mean": 2142915.7407407407,
+          "median": 17350.0,
+          "stdev": 5420278.590008203,
+          "min": 8700,
+          "max": 22263000
+        },
+        "ca_acs_v4_session": {
+          "requests": 108,
+          "mean": 1445362.037037037,
+          "median": 9450.0,
+          "stdev": 4788160.6243741475,
+          "min": 8200,
+          "max": 18585100
+        },
+        "ca_acs_v5_persistent": {
+          "requests": 108,
+          "mean": 747331.4814814815,
+          "median": 14150.0,
+          "stdev": 3094188.1887517553,
+          "min": 8500,
+          "max": 18077800
+        },
+        "ca_acs_v5_session": {
+          "requests": 108,
+          "mean": 1353702.7777777778,
+          "median": 10150.0,
+          "stdev": 4482694.0710542705,
+          "min": 8700,
+          "max": 18440800
+        },
+        "ca_acs_v6_recurrence_aware": {
+          "requests": 108,
+          "mean": 660052.7777777778,
+          "median": 14300.0,
+          "stdev": 2598123.684704069,
+          "min": 8600,
+          "max": 14874600
+        },
+        "exact_cache": {
+          "requests": 108,
+          "mean": 3187103.703703704,
+          "median": 890650.0,
+          "stdev": 7018705.754710131,
+          "min": 689100,
+          "max": 28909300
+        }
+      },
+      "slight_change": {
+        "always_recompute": {
+          "requests": 108,
+          "mean": 15469658.333333334,
+          "median": 14793900.0,
+          "stdev": 1585789.0369012123,
+          "min": 13892900,
+          "max": 21681400
+        },
+        "ca_acs_v4_persistent": {
+          "requests": 108,
+          "mean": 16583508.333333334,
+          "median": 15873950.0,
+          "stdev": 1558519.4610561186,
+          "min": 14976800,
+          "max": 21453900
+        },
+        "ca_acs_v4_session": {
+          "requests": 108,
+          "mean": 15626536.111111112,
+          "median": 14706550.0,
+          "stdev": 1846554.2362398645,
+          "min": 13929500,
+          "max": 24316300
+        },
+        "ca_acs_v5_persistent": {
+          "requests": 108,
+          "mean": 16709386.111111112,
+          "median": 16223200.0,
+          "stdev": 1533447.6615587098,
+          "min": 15022200,
+          "max": 21415100
+        },
+        "ca_acs_v5_session": {
+          "requests": 108,
+          "mean": 15228525.925925925,
+          "median": 14650600.0,
+          "stdev": 1510979.4564540703,
+          "min": 13869800,
+          "max": 23019500
+        },
+        "ca_acs_v6_recurrence_aware": {
+          "requests": 108,
+          "mean": 15684517.592592593,
+          "median": 14920850.0,
+          "stdev": 1816225.7247744477,
+          "min": 13938400,
+          "max": 22083500
+        },
+        "exact_cache": {
+          "requests": 108,
+          "mean": 25475328.703703705,
+          "median": 25466200.0,
+          "stdev": 1857172.940681159,
+          "min": 22383900,
+          "max": 31003400
+        }
+      },
+      "unique": {
+        "always_recompute": {
+          "requests": 108,
+          "mean": 15195269.444444444,
+          "median": 14538600.0,
+          "stdev": 1665309.614526741,
+          "min": 13848400,
+          "max": 21889800
+        },
+        "ca_acs_v4_persistent": {
+          "requests": 108,
+          "mean": 16457878.703703703,
+          "median": 15708650.0,
+          "stdev": 1591500.6837462117,
+          "min": 14875100,
+          "max": 21375000
+        },
+        "ca_acs_v4_session": {
+          "requests": 108,
+          "mean": 16074488.888888888,
+          "median": 14925650.0,
+          "stdev": 2176343.2972194497,
+          "min": 13918700,
+          "max": 25639000
+        },
+        "ca_acs_v5_persistent": {
+          "requests": 108,
+          "mean": 16476099.074074075,
+          "median": 15692350.0,
+          "stdev": 1726741.514540181,
+          "min": 15063800,
+          "max": 21945500
+        },
+        "ca_acs_v5_session": {
+          "requests": 108,
+          "mean": 15445639.814814815,
+          "median": 14769100.0,
+          "stdev": 1615273.0418730557,
+          "min": 13949500,
+          "max": 23950000
+        },
+        "ca_acs_v6_recurrence_aware": {
+          "requests": 108,
+          "mean": 15041762.962962963,
+          "median": 14721900.0,
+          "stdev": 1059053.4900042606,
+          "min": 13933600,
+          "max": 19535200
+        },
+        "exact_cache": {
+          "requests": 108,
+          "mean": 25569782.407407407,
+          "median": 25566450.0,
+          "stdev": 2224123.7555003692,
+          "min": 22563800,
+          "max": 40556100
+        }
+      }
+    },
+    "medium": {
+      "drift": {
+        "always_recompute": {
+          "requests": 108,
+          "mean": 274375.9259259259,
+          "median": 263050.0,
+          "stdev": 74379.69006070925,
+          "min": 181300,
+          "max": 432200
+        },
+        "ca_acs_v4_persistent": {
+          "requests": 108,
+          "mean": 827828.7037037037,
+          "median": 930050.0,
+          "stdev": 854502.3347010346,
+          "min": 9700,
+          "max": 3317200
+        },
+        "ca_acs_v4_session": {
+          "requests": 108,
+          "mean": 172336.11111111112,
+          "median": 206500.0,
+          "stdev": 148976.6640813586,
+          "min": 8800,
+          "max": 475400
+        },
+        "ca_acs_v5_persistent": {
+          "requests": 108,
+          "mean": 165469.44444444444,
+          "median": 207950.0,
+          "stdev": 137915.74053580302,
+          "min": 8900,
+          "max": 428000
+        },
+        "ca_acs_v5_session": {
+          "requests": 108,
+          "mean": 153449.07407407407,
+          "median": 204600.0,
+          "stdev": 127973.14006686676,
+          "min": 9000,
+          "max": 583000
+        },
+        "ca_acs_v6_recurrence_aware": {
+          "requests": 108,
+          "mean": 183211.11111111112,
+          "median": 214150.0,
+          "stdev": 155881.05538131078,
+          "min": 9400,
+          "max": 536500
+        },
+        "exact_cache": {
+          "requests": 108,
+          "mean": 5740191.666666667,
+          "median": 7579000.0,
+          "stdev": 3893583.6772566047,
+          "min": 715100,
+          "max": 14461400
+        }
+      },
+      "repeated": {
+        "always_recompute": {
+          "requests": 108,
+          "mean": 235692.59259259258,
+          "median": 229250.0,
+          "stdev": 45340.55291910365,
+          "min": 190800,
+          "max": 411400
+        },
+        "ca_acs_v4_persistent": {
+          "requests": 108,
+          "mean": 264769.44444444444,
+          "median": 16950.0,
+          "stdev": 817582.6090998341,
+          "min": 10000,
+          "max": 3256500
+        },
+        "ca_acs_v4_session": {
+          "requests": 108,
+          "mean": 46792.59259259259,
+          "median": 15300.0,
+          "stdev": 108674.67932285757,
+          "min": 8100,
+          "max": 529400
+        },
+        "ca_acs_v5_persistent": {
+          "requests": 108,
+          "mean": 38864.81481481482,
+          "median": 11300.0,
+          "stdev": 89189.05606852946,
+          "min": 8800,
+          "max": 488700
+        },
+        "ca_acs_v5_session": {
+          "requests": 108,
+          "mean": 41258.333333333336,
+          "median": 11900.0,
+          "stdev": 93470.00430944398,
+          "min": 8900,
+          "max": 505000
+        },
+        "ca_acs_v6_recurrence_aware": {
+          "requests": 108,
+          "mean": 43892.59259259259,
+          "median": 14900.0,
+          "stdev": 98587.50911734869,
+          "min": 9000,
+          "max": 487200
+        },
+        "exact_cache": {
+          "requests": 108,
+          "mean": 1828241.6666666667,
+          "median": 909350.0,
+          "stdev": 2496724.3229646273,
+          "min": 698300,
+          "max": 11411600
+        }
+      },
+      "slight_change": {
+        "always_recompute": {
+          "requests": 108,
+          "mean": 277050.9259259259,
+          "median": 221400.0,
+          "stdev": 93050.81768599266,
+          "min": 190800,
+          "max": 553900
+        },
+        "ca_acs_v4_persistent": {
+          "requests": 108,
+          "mean": 1279663.888888889,
+          "median": 1084300.0,
+          "stdev": 543925.392674354,
+          "min": 827700,
+          "max": 3259400
+        },
+        "ca_acs_v4_session": {
+          "requests": 108,
+          "mean": 262120.37037037036,
+          "median": 249650.0,
+          "stdev": 64177.09399976028,
+          "min": 192900,
+          "max": 551100
+        },
+        "ca_acs_v5_persistent": {
+          "requests": 108,
+          "mean": 296371.2962962963,
+          "median": 278050.0,
+          "stdev": 83872.75971734193,
+          "min": 207500,
+          "max": 615000
+        },
+        "ca_acs_v5_session": {
+          "requests": 108,
+          "mean": 265797.22222222225,
+          "median": 232900.0,
+          "stdev": 67666.62294935899,
+          "min": 192400,
+          "max": 467400
+        },
+        "ca_acs_v6_recurrence_aware": {
+          "requests": 108,
+          "mean": 254741.66666666666,
+          "median": 227700.0,
+          "stdev": 56831.59599851404,
+          "min": 204800,
+          "max": 470300
+        },
+        "exact_cache": {
+          "requests": 108,
+          "mean": 9163644.444444444,
+          "median": 8958000.0,
+          "stdev": 989883.335364526,
+          "min": 8125400,
+          "max": 17418500
+        }
+      },
+      "unique": {
+        "always_recompute": {
+          "requests": 108,
+          "mean": 252475.92592592593,
+          "median": 221050.0,
+          "stdev": 59457.6026915502,
+          "min": 189600,
+          "max": 405400
+        },
+        "ca_acs_v4_persistent": {
+          "requests": 108,
+          "mean": 1187900.9259259258,
+          "median": 1000800.0,
+          "stdev": 524379.6989689089,
+          "min": 852200,
+          "max": 3125900
+        },
+        "ca_acs_v4_session": {
+          "requests": 108,
+          "mean": 273320.3703703704,
+          "median": 239700.0,
+          "stdev": 75449.79485582965,
+          "min": 197400,
+          "max": 518300
+        },
+        "ca_acs_v5_persistent": {
+          "requests": 108,
+          "mean": 255712.96296296295,
+          "median": 232850.0,
+          "stdev": 57006.72052952464,
+          "min": 201400,
+          "max": 440900
+        },
+        "ca_acs_v5_session": {
+          "requests": 108,
+          "mean": 237136.11111111112,
+          "median": 226200.0,
+          "stdev": 45303.60605055408,
+          "min": 194300,
+          "max": 449300
+        },
+        "ca_acs_v6_recurrence_aware": {
+          "requests": 108,
+          "mean": 261442.59259259258,
+          "median": 235700.0,
+          "stdev": 58044.34206322003,
+          "min": 205700,
+          "max": 468700
+        },
+        "exact_cache": {
+          "requests": 108,
+          "mean": 11376747.222222222,
+          "median": 8986950.0,
+          "stdev": 18555352.518678326,
+          "min": 8034000,
+          "max": 200792700
+        }
+      }
+    }
+  }
+}
