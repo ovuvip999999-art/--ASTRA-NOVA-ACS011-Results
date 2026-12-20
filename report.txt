@@ -1,0 +1,1814 @@
+C:\Users\lenovo\Desktop\ASTRA-NOVA\ASTRA-NOVA>py -3 -m py_compile benchmarks\ca_acs_011.py
+
+C:\Users\lenovo\Desktop\ASTRA-NOVA\ASTRA-NOVA>py -3 -m unittest tests.test_acs011 -v
+test_different_key_never_reuses_other_key_result (tests.test_acs011.ACS011Tests.test_different_key_never_reuses_other_key_result) ... ok
+test_first_seen_key_skips_persistent_probe (tests.test_acs011.ACS011Tests.test_first_seen_key_skips_persistent_probe) ... ok
+test_recurrence_survives_controller_restart (tests.test_acs011.ACS011Tests.test_recurrence_survives_controller_restart) ... ok
+test_repeated_key_is_detected_after_session_eviction (tests.test_acs011.ACS011Tests.test_repeated_key_is_detected_after_session_eviction) ... ok
+test_session_reuse_and_persistent_admission (tests.test_acs011.ACS011Tests.test_session_reuse_and_persistent_admission) ... ok
+test_unique_keys_are_recorded_independently (tests.test_acs011.ACS011Tests.test_unique_keys_are_recorded_independently) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.355s
+
+OK
+
+C:\Users\lenovo\Desktop\ASTRA-NOVA\ASTRA-NOVA>py -3 -m unittest discover -s tests -v
+test_different_key_never_reuses_other_key_result (test_acs011.ACS011Tests.test_different_key_never_reuses_other_key_result) ... ok
+test_first_seen_key_skips_persistent_probe (test_acs011.ACS011Tests.test_first_seen_key_skips_persistent_probe) ... ok
+test_recurrence_survives_controller_restart (test_acs011.ACS011Tests.test_recurrence_survives_controller_restart) ... ok
+test_repeated_key_is_detected_after_session_eviction (test_acs011.ACS011Tests.test_repeated_key_is_detected_after_session_eviction) ... ok
+test_session_reuse_and_persistent_admission (test_acs011.ACS011Tests.test_session_reuse_and_persistent_admission) ... ok
+test_unique_keys_are_recorded_independently (test_acs011.ACS011Tests.test_unique_keys_are_recorded_independently) ... ok
+test_first_run_then_reuse (test_nova.NovaTests.test_first_run_then_reuse) ... ok
+test_identity_is_stable (test_nova.NovaTests.test_identity_is_stable) ... ok
+test_unverified_result_not_stored (test_nova.NovaTests.test_unverified_result_not_stored) ... ok
+test_version_changes_identity (test_nova.NovaTests.test_version_changes_identity) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.424s
+
+OK
+
+C:\Users\lenovo\Desktop\ASTRA-NOVA\ASTRA-NOVA>py -3 -m benchmarks.acs011_runner
+========================================================================
+ACS-011: Recurrence-Aware Adaptive Computation Selection
+========================================================================
+Computations: 3
+Scenarios:    4
+Seeds:        3
+Repeats:      3
+Strategies:   7
+Strategy runs:   756
+Requests:     9072
+Output:       C:\Users\lenovo\Desktop\ASTRA-NOVA\ASTRA-NOVA\results\acs-011
+========================================================================
+
+[COMPUTATION] cheap
+  Calibrated compute prior: 5100 ns
+
+  [SCENARIO] repeated
+    seed=42, repeat=1/3, workload_seed=42
+      ca_acs_v5_session: 12/12 correct
+      always_recompute: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+    seed=42, repeat=2/3, workload_seed=42
+      ca_acs_v5_session: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      exact_cache: 12/12 correct
+    seed=42, repeat=3/3, workload_seed=42
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      always_recompute: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+    seed=43, repeat=1/3, workload_seed=43
+      ca_acs_v4_persistent: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      exact_cache: 12/12 correct
+    seed=43, repeat=2/3, workload_seed=43
+      ca_acs_v4_session: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+    seed=43, repeat=3/3, workload_seed=43
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+      always_recompute: 12/12 correct
+    seed=44, repeat=1/3, workload_seed=44
+      ca_acs_v5_persistent: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+    seed=44, repeat=2/3, workload_seed=44
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      exact_cache: 12/12 correct
+    seed=44, repeat=3/3, workload_seed=44
+      always_recompute: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+
+  [SCENARIO] slight_change
+    seed=42, repeat=1/3, workload_seed=42
+      ca_acs_v5_session: 12/12 correct
+      always_recompute: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+    seed=42, repeat=2/3, workload_seed=1000045
+      always_recompute: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      exact_cache: 12/12 correct
+    seed=42, repeat=3/3, workload_seed=2000048
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+      exact_cache: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+    seed=43, repeat=1/3, workload_seed=43
+      ca_acs_v4_persistent: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      exact_cache: 12/12 correct
+    seed=43, repeat=2/3, workload_seed=1000046
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+    seed=43, repeat=3/3, workload_seed=2000049
+      ca_acs_v5_session: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+    seed=44, repeat=1/3, workload_seed=44
+      ca_acs_v5_persistent: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+    seed=44, repeat=2/3, workload_seed=1000047
+      always_recompute: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+    seed=44, repeat=3/3, workload_seed=2000050
+      always_recompute: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+
+  [SCENARIO] unique
+    seed=42, repeat=1/3, workload_seed=42
+      ca_acs_v5_session: 12/12 correct
+      always_recompute: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+    seed=42, repeat=2/3, workload_seed=1000045
+      always_recompute: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      exact_cache: 12/12 correct
+    seed=42, repeat=3/3, workload_seed=2000048
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+      exact_cache: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+    seed=43, repeat=1/3, workload_seed=43
+      ca_acs_v4_persistent: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      exact_cache: 12/12 correct
+    seed=43, repeat=2/3, workload_seed=1000046
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+    seed=43, repeat=3/3, workload_seed=2000049
+      ca_acs_v5_session: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+    seed=44, repeat=1/3, workload_seed=44
+      ca_acs_v5_persistent: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+    seed=44, repeat=2/3, workload_seed=1000047
+      always_recompute: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+    seed=44, repeat=3/3, workload_seed=2000050
+      always_recompute: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+
+  [SCENARIO] drift
+    seed=42, repeat=1/3, workload_seed=42
+      ca_acs_v5_session: 12/12 correct
+      always_recompute: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+    seed=42, repeat=2/3, workload_seed=42
+      ca_acs_v5_session: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      exact_cache: 12/12 correct
+    seed=42, repeat=3/3, workload_seed=42
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      always_recompute: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+    seed=43, repeat=1/3, workload_seed=43
+      ca_acs_v4_persistent: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      exact_cache: 12/12 correct
+    seed=43, repeat=2/3, workload_seed=43
+      ca_acs_v4_session: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+    seed=43, repeat=3/3, workload_seed=43
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+      always_recompute: 12/12 correct
+    seed=44, repeat=1/3, workload_seed=44
+      ca_acs_v5_persistent: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+    seed=44, repeat=2/3, workload_seed=44
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      exact_cache: 12/12 correct
+    seed=44, repeat=3/3, workload_seed=44
+      always_recompute: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+
+[COMPUTATION] medium
+  Calibrated compute prior: 277200 ns
+
+  [SCENARIO] repeated
+    seed=42, repeat=1/3, workload_seed=42
+      ca_acs_v5_session: 12/12 correct
+      always_recompute: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+    seed=42, repeat=2/3, workload_seed=42
+      ca_acs_v5_session: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      exact_cache: 12/12 correct
+    seed=42, repeat=3/3, workload_seed=42
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      always_recompute: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+    seed=43, repeat=1/3, workload_seed=43
+      ca_acs_v4_persistent: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      exact_cache: 12/12 correct
+    seed=43, repeat=2/3, workload_seed=43
+      ca_acs_v4_session: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+    seed=43, repeat=3/3, workload_seed=43
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+      always_recompute: 12/12 correct
+    seed=44, repeat=1/3, workload_seed=44
+      ca_acs_v5_persistent: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+    seed=44, repeat=2/3, workload_seed=44
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      exact_cache: 12/12 correct
+    seed=44, repeat=3/3, workload_seed=44
+      always_recompute: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+
+  [SCENARIO] slight_change
+    seed=42, repeat=1/3, workload_seed=42
+      ca_acs_v5_session: 12/12 correct
+      always_recompute: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+    seed=42, repeat=2/3, workload_seed=1000045
+      always_recompute: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      exact_cache: 12/12 correct
+    seed=42, repeat=3/3, workload_seed=2000048
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+      exact_cache: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+    seed=43, repeat=1/3, workload_seed=43
+      ca_acs_v4_persistent: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      exact_cache: 12/12 correct
+    seed=43, repeat=2/3, workload_seed=1000046
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+    seed=43, repeat=3/3, workload_seed=2000049
+      ca_acs_v5_session: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+    seed=44, repeat=1/3, workload_seed=44
+      ca_acs_v5_persistent: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+    seed=44, repeat=2/3, workload_seed=1000047
+      always_recompute: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+    seed=44, repeat=3/3, workload_seed=2000050
+      always_recompute: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+
+  [SCENARIO] unique
+    seed=42, repeat=1/3, workload_seed=42
+      ca_acs_v5_session: 12/12 correct
+      always_recompute: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+    seed=42, repeat=2/3, workload_seed=1000045
+      always_recompute: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      exact_cache: 12/12 correct
+    seed=42, repeat=3/3, workload_seed=2000048
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+      exact_cache: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+    seed=43, repeat=1/3, workload_seed=43
+      ca_acs_v4_persistent: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      exact_cache: 12/12 correct
+    seed=43, repeat=2/3, workload_seed=1000046
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+    seed=43, repeat=3/3, workload_seed=2000049
+      ca_acs_v5_session: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+    seed=44, repeat=1/3, workload_seed=44
+      ca_acs_v5_persistent: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+    seed=44, repeat=2/3, workload_seed=1000047
+      always_recompute: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+    seed=44, repeat=3/3, workload_seed=2000050
+      always_recompute: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+
+  [SCENARIO] drift
+    seed=42, repeat=1/3, workload_seed=42
+      ca_acs_v5_session: 12/12 correct
+      always_recompute: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+    seed=42, repeat=2/3, workload_seed=42
+      ca_acs_v5_session: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      exact_cache: 12/12 correct
+    seed=42, repeat=3/3, workload_seed=42
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      always_recompute: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+    seed=43, repeat=1/3, workload_seed=43
+      ca_acs_v4_persistent: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      exact_cache: 12/12 correct
+    seed=43, repeat=2/3, workload_seed=43
+      ca_acs_v4_session: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+    seed=43, repeat=3/3, workload_seed=43
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+      always_recompute: 12/12 correct
+    seed=44, repeat=1/3, workload_seed=44
+      ca_acs_v5_persistent: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+    seed=44, repeat=2/3, workload_seed=44
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      exact_cache: 12/12 correct
+    seed=44, repeat=3/3, workload_seed=44
+      always_recompute: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+
+[COMPUTATION] expensive
+  Calibrated compute prior: 14585400 ns
+
+  [SCENARIO] repeated
+    seed=42, repeat=1/3, workload_seed=42
+      ca_acs_v5_session: 12/12 correct
+      always_recompute: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+    seed=42, repeat=2/3, workload_seed=42
+      ca_acs_v5_session: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      exact_cache: 12/12 correct
+    seed=42, repeat=3/3, workload_seed=42
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      always_recompute: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+    seed=43, repeat=1/3, workload_seed=43
+      ca_acs_v4_persistent: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      exact_cache: 12/12 correct
+    seed=43, repeat=2/3, workload_seed=43
+      ca_acs_v4_session: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+    seed=43, repeat=3/3, workload_seed=43
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+      always_recompute: 12/12 correct
+    seed=44, repeat=1/3, workload_seed=44
+      ca_acs_v5_persistent: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+    seed=44, repeat=2/3, workload_seed=44
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      exact_cache: 12/12 correct
+    seed=44, repeat=3/3, workload_seed=44
+      always_recompute: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+
+  [SCENARIO] slight_change
+    seed=42, repeat=1/3, workload_seed=42
+      ca_acs_v5_session: 12/12 correct
+      always_recompute: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+    seed=42, repeat=2/3, workload_seed=1000045
+      always_recompute: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      exact_cache: 12/12 correct
+    seed=42, repeat=3/3, workload_seed=2000048
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+      exact_cache: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+    seed=43, repeat=1/3, workload_seed=43
+      ca_acs_v4_persistent: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      exact_cache: 12/12 correct
+    seed=43, repeat=2/3, workload_seed=1000046
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+    seed=43, repeat=3/3, workload_seed=2000049
+      ca_acs_v5_session: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+    seed=44, repeat=1/3, workload_seed=44
+      ca_acs_v5_persistent: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+    seed=44, repeat=2/3, workload_seed=1000047
+      always_recompute: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+    seed=44, repeat=3/3, workload_seed=2000050
+      always_recompute: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+
+  [SCENARIO] unique
+    seed=42, repeat=1/3, workload_seed=42
+      ca_acs_v5_session: 12/12 correct
+      always_recompute: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+    seed=42, repeat=2/3, workload_seed=1000045
+      always_recompute: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      exact_cache: 12/12 correct
+    seed=42, repeat=3/3, workload_seed=2000048
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+      exact_cache: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+    seed=43, repeat=1/3, workload_seed=43
+      ca_acs_v4_persistent: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      exact_cache: 12/12 correct
+    seed=43, repeat=2/3, workload_seed=1000046
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+    seed=43, repeat=3/3, workload_seed=2000049
+      ca_acs_v5_session: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+    seed=44, repeat=1/3, workload_seed=44
+      ca_acs_v5_persistent: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+    seed=44, repeat=2/3, workload_seed=1000047
+      always_recompute: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+    seed=44, repeat=3/3, workload_seed=2000050
+      always_recompute: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+
+  [SCENARIO] drift
+    seed=42, repeat=1/3, workload_seed=42
+      ca_acs_v5_session: 12/12 correct
+      always_recompute: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+    seed=42, repeat=2/3, workload_seed=42
+      ca_acs_v5_session: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      exact_cache: 12/12 correct
+    seed=42, repeat=3/3, workload_seed=42
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      always_recompute: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+    seed=43, repeat=1/3, workload_seed=43
+      ca_acs_v4_persistent: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      exact_cache: 12/12 correct
+    seed=43, repeat=2/3, workload_seed=43
+      ca_acs_v4_session: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+    seed=43, repeat=3/3, workload_seed=43
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+      always_recompute: 12/12 correct
+    seed=44, repeat=1/3, workload_seed=44
+      ca_acs_v5_persistent: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+    seed=44, repeat=2/3, workload_seed=44
+      ca_acs_v6_recurrence_aware: 12/12 correct
+      always_recompute: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      exact_cache: 12/12 correct
+    seed=44, repeat=3/3, workload_seed=44
+      always_recompute: 12/12 correct
+      ca_acs_v4_persistent: 12/12 correct
+      exact_cache: 12/12 correct
+      ca_acs_v4_session: 12/12 correct
+      ca_acs_v5_persistent: 12/12 correct
+      ca_acs_v5_session: 12/12 correct
+      ca_acs_v6_recurrence_aware: 12/12 correct
+
+========================================================================
+ACS-011 BENCHMARK COMPLETE
+========================================================================
+Strategy runs: 756/756
+Correctness:   9072/9072
+All correct:   True
+Results:       C:\Users\lenovo\Desktop\ASTRA-NOVA\ASTRA-NOVA\results\acs-011
+
+C:\Users\lenovo\Desktop\ASTRA-NOVA\ASTRA-NOVA>type results\acs-011\summary.json
+{
+  "experiment": "ACS-011",
+  "title": "Recurrence-Aware Adaptive Computation Selection",
+  "configuration": {
+    "size": 30,
+    "requests_per_workload": 12,
+    "repeats": 3,
+    "base_seeds": [
+      42,
+      43,
+      44
+    ],
+    "computations": [
+      "cheap",
+      "medium",
+      "expensive"
+    ],
+    "scenarios": [
+      "repeated",
+      "slight_change",
+      "unique",
+      "drift"
+    ],
+    "strategies": [
+      "always_recompute",
+      "exact_cache",
+      "ca_acs_v4_persistent",
+      "ca_acs_v4_session",
+      "ca_acs_v5_persistent",
+      "ca_acs_v5_session",
+      "ca_acs_v6_recurrence_aware"
+    ],
+    "strategy_runs": 756,
+    "expected_requests": 9072,
+    "seed_policy": {
+      "repeated": "same base seed across repeats",
+      "drift": "same base seed across repeats",
+      "slight_change": "base_seed + repeat * 1000003",
+      "unique": "base_seed + repeat * 1000003"
+    },
+    "persistent_database_scope": "per computation, scenario and base seed; shared across repeats for v5 persistent and ACS-011"
+  },
+  "execution": {
+    "completed_strategy_runs": 756,
+    "correct_requests": 9072,
+    "total_requests": 9072,
+    "all_correct": true
+  },
+  "aggregation": {
+    "cheap": {
+      "drift": {
+        "always_recompute": {
+          "requests": 108,
+          "mean": 4058.3333333333335,
+          "median": 3600.0,
+          "stdev": 2641.159650431117,
+          "min": 1900,
+          "max": 15100
+        },
+        "ca_acs_v4_persistent": {
+          "requests": 108,
+          "mean": 742280.5555555555,
+          "median": 775300.0,
+          "stdev": 819033.4207984038,
+          "min": 9300,
+          "max": 3487900
+        },
+        "ca_acs_v4_session": {
+          "requests": 108,
+          "mean": 19862.962962962964,
+          "median": 15450.0,
+          "stdev": 14684.937878132027,
+          "min": 8600,
+          "max": 81100
+        },
+        "ca_acs_v5_persistent": {
+          "requests": 108,
+          "mean": 24484.25925925926,
+          "median": 19000.0,
+          "stdev": 17777.961585563287,
+          "min": 9100,
+          "max": 106500
+        },
+        "ca_acs_v5_session": {
+          "requests": 108,
+          "mean": 27989.814814814814,
+          "median": 22550.0,
+          "stdev": 20338.297467846704,
+          "min": 9600,
+          "max": 102200
+        },
+        "ca_acs_v6_recurrence_aware": {
+          "requests": 108,
+          "mean": 23989.814814814814,
+          "median": 16500.0,
+          "stdev": 24000.30350203274,
+          "min": 8800,
+          "max": 194300
+        },
+        "exact_cache": {
+          "requests": 108,
+          "mean": 6121798.148148148,
+          "median": 8266600.0,
+          "stdev": 4136627.590763935,
+          "min": 753700,
+          "max": 13471400
+        }
+      },
+      "repeated": {
+        "always_recompute": {
+          "requests": 108,
+          "mean": 3443.5185185185187,
+          "median": 2800.0,
+          "stdev": 2109.049178873313,
+          "min": 1900,
+          "max": 12300
+        },
+        "ca_acs_v4_persistent": {
+          "requests": 108,
+          "mean": 242892.59259259258,
+          "median": 14200.0,
+          "stdev": 760441.8936312473,
+          "min": 8800,
+          "max": 3801400
+        },
+        "ca_acs_v4_session": {
+          "requests": 108,
+          "mean": 21228.703703703704,
+          "median": 13700.0,
+          "stdev": 41731.276625226805,
+          "min": 7800,
+          "max": 422000
+        },
+        "ca_acs_v5_persistent": {
+          "requests": 108,
+          "mean": 20224.074074074073,
+          "median": 12850.0,
+          "stdev": 19950.990748454802,
+          "min": 8300,
+          "max": 108400
+        },
+        "ca_acs_v5_session": {
+          "requests": 108,
+          "mean": 21533.333333333332,
+          "median": 11750.0,
+          "stdev": 27162.019937825018,
+          "min": 8400,
+          "max": 189300
+        },
+        "ca_acs_v6_recurrence_aware": {
+          "requests": 108,
+          "mean": 17499.074074074073,
+          "median": 11150.0,
+          "stdev": 17099.617394038356,
+          "min": 8500,
+          "max": 88300
+        },
+        "exact_cache": {
+          "requests": 108,
+          "mean": 1963274.0740740742,
+          "median": 895250.0,
+          "stdev": 3123842.1459146417,
+          "min": 686400,
+          "max": 14864500
+        }
+      },
+      "slight_change": {
+        "always_recompute": {
+          "requests": 108,
+          "mean": 5471.2962962962965,
+          "median": 2650.0,
+          "stdev": 20147.377793369815,
+          "min": 2000,
+          "max": 211300
+        },
+        "ca_acs_v4_persistent": {
+          "requests": 108,
+          "mean": 1017868.5185185185,
+          "median": 832950.0,
+          "stdev": 497476.22939466964,
+          "min": 699500,
+          "max": 3314500
+        },
+        "ca_acs_v4_session": {
+          "requests": 108,
+          "mean": 23355.555555555555,
+          "median": 18450.0,
+          "stdev": 14812.007842422565,
+          "min": 12700,
+          "max": 86100
+        },
+        "ca_acs_v5_persistent": {
+          "requests": 108,
+          "mean": 22588.88888888889,
+          "median": 17050.0,
+          "stdev": 15520.564189892893,
+          "min": 13200,
+          "max": 83700
+        },
+        "ca_acs_v5_session": {
+          "requests": 108,
+          "mean": 25821.296296296296,
+          "median": 18600.0,
+          "stdev": 23258.888566939993,
+          "min": 12200,
+          "max": 171200
+        },
+        "ca_acs_v6_recurrence_aware": {
+          "requests": 108,
+          "mean": 22683.333333333332,
+          "median": 17000.0,
+          "stdev": 17932.24787969126,
+          "min": 13400,
+          "max": 141900
+        },
+        "exact_cache": {
+          "requests": 108,
+          "mean": 11670977.777777778,
+          "median": 11289150.0,
+          "stdev": 1864812.9683639035,
+          "min": 9281000,
+          "max": 15971100
+        }
+      },
+      "unique": {
+        "always_recompute": {
+          "requests": 108,
+          "mean": 4286.111111111111,
+          "median": 3600.0,
+          "stdev": 3096.4996316562597,
+          "min": 1900,
+          "max": 21100
+        },
+        "ca_acs_v4_persistent": {
+          "requests": 108,
+          "mean": 1181760.1851851852,
+          "median": 838600.0,
+          "stdev": 1046196.7370906061,
+          "min": 707000,
+          "max": 9911300
+        },
+        "ca_acs_v4_session": {
+          "requests": 108,
+          "mean": 22955.555555555555,
+          "median": 18750.0,
+          "stdev": 16064.119962069608,
+          "min": 10900,
+          "max": 103000
+        },
+        "ca_acs_v5_persistent": {
+          "requests": 108,
+          "mean": 23875.925925925927,
+          "median": 18050.0,
+          "stdev": 17066.597810251802,
+          "min": 12300,
+          "max": 113400
+        },
+        "ca_acs_v5_session": {
+          "requests": 108,
+          "mean": 26778.703703703704,
+          "median": 20250.0,
+          "stdev": 19253.741235794652,
+          "min": 12200,
+          "max": 105100
+        },
+        "ca_acs_v6_recurrence_aware": {
+          "requests": 108,
+          "mean": 22176.85185185185,
+          "median": 18000.0,
+          "stdev": 13896.55108480566,
+          "min": 13200,
+          "max": 78200
+        },
+        "exact_cache": {
+          "requests": 108,
+          "mean": 10067790.74074074,
+          "median": 9718200.0,
+          "stdev": 1579838.22515803,
+          "min": 7884500,
+          "max": 18213900
+        }
+      }
+    },
+    "expensive": {
+      "drift": {
+        "always_recompute": {
+          "requests": 108,
+          "mean": 15172422.222222222,
+          "median": 14417100.0,
+          "stdev": 1880839.3403907125,
+          "min": 13195100,
+          "max": 22981900
+        },
+        "ca_acs_v4_persistent": {
+          "requests": 108,
+          "mean": 10141927.777777778,
+          "median": 14967150.0,
+          "stdev": 7756994.59949563,
+          "min": 9600,
+          "max": 21148700
+        },
+        "ca_acs_v4_session": {
+          "requests": 108,
+          "mean": 9866855.555555556,
+          "median": 14149900.0,
+          "stdev": 9054849.434185157,
+          "min": 8500,
+          "max": 33869400
+        },
+        "ca_acs_v5_persistent": {
+          "requests": 108,
+          "mean": 8954535.185185185,
+          "median": 13990600.0,
+          "stdev": 8185059.34736407,
+          "min": 9700,
+          "max": 26525600
+        },
+        "ca_acs_v5_session": {
+          "requests": 108,
+          "mean": 8881329.629629629,
+          "median": 14175650.0,
+          "stdev": 7679224.542592987,
+          "min": 8400,
+          "max": 28053500
+        },
+        "ca_acs_v6_recurrence_aware": {
+          "requests": 108,
+          "mean": 8727219.444444444,
+          "median": 14028650.0,
+          "stdev": 8082803.880067675,
+          "min": 8600,
+          "max": 30833700
+        },
+        "exact_cache": {
+          "requests": 108,
+          "mean": 15904392.592592593,
+          "median": 21608150.0,
+          "stdev": 13213399.228570575,
+          "min": 617400,
+          "max": 44667300
+        }
+      },
+      "repeated": {
+        "always_recompute": {
+          "requests": 108,
+          "mean": 15245166.666666666,
+          "median": 14649950.0,
+          "stdev": 1787658.264871286,
+          "min": 12851400,
+          "max": 23043700
+        },
+        "ca_acs_v4_persistent": {
+          "requests": 108,
+          "mean": 2238605.5555555555,
+          "median": 15200.0,
+          "stdev": 5623985.920782973,
+          "min": 8600,
+          "max": 20587200
+        },
+        "ca_acs_v4_session": {
+          "requests": 108,
+          "mean": 1417399.0740740742,
+          "median": 9200.0,
+          "stdev": 4697264.865069455,
+          "min": 7700,
+          "max": 19324600
+        },
+        "ca_acs_v5_persistent": {
+          "requests": 108,
+          "mean": 862215.7407407408,
+          "median": 14600.0,
+          "stdev": 3643739.303260285,
+          "min": 8300,
+          "max": 22069500
+        },
+        "ca_acs_v5_session": {
+          "requests": 108,
+          "mean": 1402751.851851852,
+          "median": 10950.0,
+          "stdev": 4635142.119114479,
+          "min": 8500,
+          "max": 18864000
+        },
+        "ca_acs_v6_recurrence_aware": {
+          "requests": 108,
+          "mean": 722877.7777777778,
+          "median": 13300.0,
+          "stdev": 2892622.886519034,
+          "min": 8400,
+          "max": 17782500
+        },
+        "exact_cache": {
+          "requests": 108,
+          "mean": 3307937.962962963,
+          "median": 931800.0,
+          "stdev": 7364945.16570076,
+          "min": 702600,
+          "max": 35496900
+        }
+      },
+      "slight_change": {
+        "always_recompute": {
+          "requests": 108,
+          "mean": 15130345.370370371,
+          "median": 14470600.0,
+          "stdev": 1676001.0663115438,
+          "min": 13186900,
+          "max": 22169600
+        },
+        "ca_acs_v4_persistent": {
+          "requests": 108,
+          "mean": 16189009.25925926,
+          "median": 15425700.0,
+          "stdev": 1741583.2178719677,
+          "min": 13964400,
+          "max": 21480100
+        },
+        "ca_acs_v4_session": {
+          "requests": 108,
+          "mean": 15343791.666666666,
+          "median": 14502550.0,
+          "stdev": 1774797.2184878858,
+          "min": 13384500,
+          "max": 22454200
+        },
+        "ca_acs_v5_persistent": {
+          "requests": 108,
+          "mean": 16546512.962962963,
+          "median": 15526850.0,
+          "stdev": 2508531.1780839353,
+          "min": 13459400,
+          "max": 29156300
+        },
+        "ca_acs_v5_session": {
+          "requests": 108,
+          "mean": 15392015.74074074,
+          "median": 14635050.0,
+          "stdev": 1466299.5954380159,
+          "min": 13947800,
+          "max": 20114100
+        },
+        "ca_acs_v6_recurrence_aware": {
+          "requests": 108,
+          "mean": 15230611.111111112,
+          "median": 14623050.0,
+          "stdev": 1436861.8316455747,
+          "min": 12971400,
+          "max": 20422100
+        },
+        "exact_cache": {
+          "requests": 108,
+          "mean": 26150987.962962963,
+          "median": 25107950.0,
+          "stdev": 7640536.606867465,
+          "min": 20838400,
+          "max": 95102500
+        }
+      },
+      "unique": {
+        "always_recompute": {
+          "requests": 108,
+          "mean": 15231256.481481481,
+          "median": 14624000.0,
+          "stdev": 1516539.6221854978,
+          "min": 13376400,
+          "max": 19716400
+        },
+        "ca_acs_v4_persistent": {
+          "requests": 108,
+          "mean": 16224277.777777778,
+          "median": 15548700.0,
+          "stdev": 1587047.4772994323,
+          "min": 14264300,
+          "max": 20283900
+        },
+        "ca_acs_v4_session": {
+          "requests": 108,
+          "mean": 15539949.074074075,
+          "median": 14509550.0,
+          "stdev": 3115719.670919729,
+          "min": 12929900,
+          "max": 34488400
+        },
+        "ca_acs_v5_persistent": {
+          "requests": 108,
+          "mean": 16681904.629629629,
+          "median": 15706900.0,
+          "stdev": 2151455.6855737725,
+          "min": 13763300,
+          "max": 25255400
+        },
+        "ca_acs_v5_session": {
+          "requests": 108,
+          "mean": 15316548.148148147,
+          "median": 14866800.0,
+          "stdev": 1613020.7679527893,
+          "min": 13220900,
+          "max": 21734200
+        },
+        "ca_acs_v6_recurrence_aware": {
+          "requests": 108,
+          "mean": 15418091.666666666,
+          "median": 14855900.0,
+          "stdev": 1615015.6128480588,
+          "min": 12826400,
+          "max": 23805600
+        },
+        "exact_cache": {
+          "requests": 108,
+          "mean": 24576589.814814813,
+          "median": 24706750.0,
+          "stdev": 1753386.0368958325,
+          "min": 21357400,
+          "max": 32809000
+        }
+      }
+    },
+    "medium": {
+      "drift": {
+        "always_recompute": {
+          "requests": 108,
+          "mean": 275798.14814814815,
+          "median": 292600.0,
+          "stdev": 64654.795749124634,
+          "min": 190700,
+          "max": 408700
+        },
+        "ca_acs_v4_persistent": {
+          "requests": 108,
+          "mean": 797762.0370370371,
+          "median": 937050.0,
+          "stdev": 816001.4851000771,
+          "min": 9000,
+          "max": 3244700
+        },
+        "ca_acs_v4_session": {
+          "requests": 108,
+          "mean": 173319.44444444444,
+          "median": 200200.0,
+          "stdev": 150021.88653929788,
+          "min": 8100,
+          "max": 572600
+        },
+        "ca_acs_v5_persistent": {
+          "requests": 108,
+          "mean": 167087.03703703705,
+          "median": 211350.0,
+          "stdev": 137435.4081711703,
+          "min": 8600,
+          "max": 472300
+        },
+        "ca_acs_v5_session": {
+          "requests": 108,
+          "mean": 135832.40740740742,
+          "median": 199950.0,
+          "stdev": 107168.01101450204,
+          "min": 8800,
+          "max": 304800
+        },
+        "ca_acs_v6_recurrence_aware": {
+          "requests": 108,
+          "mean": 143434.25925925927,
+          "median": 206200.0,
+          "stdev": 117417.36339464014,
+          "min": 8900,
+          "max": 421500
+        },
+        "exact_cache": {
+          "requests": 108,
+          "mean": 5432536.111111111,
+          "median": 7291300.0,
+          "stdev": 3827008.7319574007,
+          "min": 690400,
+          "max": 15609900
+        }
+      },
+      "repeated": {
+        "always_recompute": {
+          "requests": 108,
+          "mean": 315812.962962963,
+          "median": 322100.0,
+          "stdev": 135486.75770212428,
+          "min": 190100,
+          "max": 1490800
+        },
+        "ca_acs_v4_persistent": {
+          "requests": 108,
+          "mean": 292558.3333333333,
+          "median": 15300.0,
+          "stdev": 911144.2224159994,
+          "min": 8700,
+          "max": 3845000
+        },
+        "ca_acs_v4_session": {
+          "requests": 108,
+          "mean": 42860.18518518518,
+          "median": 14100.0,
+          "stdev": 100195.12732739204,
+          "min": 7900,
+          "max": 476600
+        },
+        "ca_acs_v5_persistent": {
+          "requests": 108,
+          "mean": 41933.333333333336,
+          "median": 13250.0,
+          "stdev": 90905.57183503223,
+          "min": 8700,
+          "max": 418100
+        },
+        "ca_acs_v5_session": {
+          "requests": 108,
+          "mean": 49943.51851851852,
+          "median": 16900.0,
+          "stdev": 111326.49823799469,
+          "min": 8800,
+          "max": 678400
+        },
+        "ca_acs_v6_recurrence_aware": {
+          "requests": 108,
+          "mean": 39300,
+          "median": 11850.0,
+          "stdev": 88538.75438494368,
+          "min": 9100,
+          "max": 439800
+        },
+        "exact_cache": {
+          "requests": 108,
+          "mean": 1829415.7407407407,
+          "median": 868550.0,
+          "stdev": 2585688.2565441425,
+          "min": 709700,
+          "max": 11031600
+        }
+      },
+      "slight_change": {
+        "always_recompute": {
+          "requests": 108,
+          "mean": 262210.18518518517,
+          "median": 245850.0,
+          "stdev": 62261.379907634306,
+          "min": 187000,
+          "max": 514600
+        },
+        "ca_acs_v4_persistent": {
+          "requests": 108,
+          "mean": 1342832.4074074074,
+          "median": 1109700.0,
+          "stdev": 594221.5035616641,
+          "min": 899600,
+          "max": 3533300
+        },
+        "ca_acs_v4_session": {
+          "requests": 108,
+          "mean": 269226.85185185185,
+          "median": 233650.0,
+          "stdev": 81902.20588185824,
+          "min": 198100,
+          "max": 673500
+        },
+        "ca_acs_v5_persistent": {
+          "requests": 108,
+          "mean": 280879.6296296296,
+          "median": 246250.0,
+          "stdev": 94256.88874823452,
+          "min": 201000,
+          "max": 695700
+        },
+        "ca_acs_v5_session": {
+          "requests": 108,
+          "mean": 285853.7037037037,
+          "median": 245500.0,
+          "stdev": 84284.13274681866,
+          "min": 193700,
+          "max": 503900
+        },
+        "ca_acs_v6_recurrence_aware": {
+          "requests": 108,
+          "mean": 247777.77777777778,
+          "median": 222550.0,
+          "stdev": 53501.573622299235,
+          "min": 202200,
+          "max": 406600
+        },
+        "exact_cache": {
+          "requests": 108,
+          "mean": 10868947.222222222,
+          "median": 9609850.0,
+          "stdev": 9358808.982570123,
+          "min": 7978400,
+          "max": 105836700
+        }
+      },
+      "unique": {
+        "always_recompute": {
+          "requests": 108,
+          "mean": 262775,
+          "median": 228300.0,
+          "stdev": 74352.13906884017,
+          "min": 184900,
+          "max": 544800
+        },
+        "ca_acs_v4_persistent": {
+          "requests": 108,
+          "mean": 1208572.2222222222,
+          "median": 988100.0,
+          "stdev": 539127.1768943239,
+          "min": 884700,
+          "max": 3605300
+        },
+        "ca_acs_v4_session": {
+          "requests": 108,
+          "mean": 254125,
+          "median": 243100.0,
+          "stdev": 52154.22694135603,
+          "min": 197900,
+          "max": 478000
+        },
+        "ca_acs_v5_persistent": {
+          "requests": 108,
+          "mean": 287513.8888888889,
+          "median": 259350.0,
+          "stdev": 75596.33509676448,
+          "min": 198600,
+          "max": 476100
+        },
+        "ca_acs_v5_session": {
+          "requests": 108,
+          "mean": 231478.7037037037,
+          "median": 214600.0,
+          "stdev": 39316.02857584688,
+          "min": 194500,
+          "max": 415600
+        },
+        "ca_acs_v6_recurrence_aware": {
+          "requests": 108,
+          "mean": 297850,
+          "median": 315100.0,
+          "stdev": 79837.40661699316,
+          "min": 201600,
+          "max": 479200
+        },
+        "exact_cache": {
+          "requests": 108,
+          "mean": 8862904.629629629,
+          "median": 8631450.0,
+          "stdev": 1073764.0144665926,
+          "min": 7753100,
+          "max": 17435800
+        }
+      }
+    }
+  }
+}
+C:\Users\lenovo\Desktop\ASTRA-NOVA\ASTRA-NOVA>findstr /i "ca_acs_v6_recurrence_aware" results\acs-011\diagnostics.csv
+cheap,repeated,42,0,ca_acs_v6_recurrence_aware,"{""admission_skips"": 11, ""candidate_entries"": 1, ""candidate_lookup_ns"": 10200, ""candidate_misses"": 1, ""computations"": 1, ""compute_ns"": 6100, ""estimated_compute_cost_ns"": 5300.0, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 1, ""history_flush_ns"": 0, ""history_load_ns"": 448500, ""history_lookup_update_ns"": 3100, ""history_recurrences"": 0, ""history_updates"": 1, ""key_generation_ns"": 146500, ""loaded_history_keys"": 1, ""pending_history_keys"": 1, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 1, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 11}"
+cheap,repeated,42,1,ca_acs_v6_recurrence_aware,"{""admission_skips"": 11, ""candidate_entries"": 1, ""candidate_lookup_ns"": 6700, ""candidate_misses"": 1, ""computations"": 1, ""compute_ns"": 4900, ""estimated_compute_cost_ns"": 5060.0, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 0, ""history_flush_ns"": 0, ""history_load_ns"": 372700, ""history_lookup_update_ns"": 3700, ""history_recurrences"": 1, ""history_updates"": 1, ""key_generation_ns"": 128300, ""loaded_history_keys"": 1, ""pending_history_keys"": 1, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 1, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 11}"
+cheap,repeated,42,2,ca_acs_v6_recurrence_aware,"{""admission_skips"": 11, ""candidate_entries"": 1, ""candidate_lookup_ns"": 6100, ""candidate_misses"": 1, ""computations"": 1, ""compute_ns"": 4900, ""estimated_compute_cost_ns"": 5060.0, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 0, ""history_flush_ns"": 0, ""history_load_ns"": 338200, ""history_lookup_update_ns"": 1500, ""history_recurrences"": 1, ""history_updates"": 1, ""key_generation_ns"": 119400, ""loaded_history_keys"": 1, ""pending_history_keys"": 1, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 1, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 11}"
+cheap,repeated,43,0,ca_acs_v6_recurrence_aware,"{""admission_skips"": 11, ""candidate_entries"": 1, ""candidate_lookup_ns"": 6800, ""candidate_misses"": 1, ""computations"": 1, ""compute_ns"": 5200, ""estimated_compute_cost_ns"": 5120.0, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 1, ""history_flush_ns"": 0, ""history_load_ns"": 443200, ""history_lookup_update_ns"": 1600, ""history_recurrences"": 0, ""history_updates"": 1, ""key_generation_ns"": 137300, ""loaded_history_keys"": 1, ""pending_history_keys"": 1, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 1, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 11}"
+cheap,repeated,43,1,ca_acs_v6_recurrence_aware,"{""admission_skips"": 11, ""candidate_entries"": 1, ""candidate_lookup_ns"": 7600, ""candidate_misses"": 1, ""computations"": 1, ""compute_ns"": 5400, ""estimated_compute_cost_ns"": 5160.0, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 0, ""history_flush_ns"": 0, ""history_load_ns"": 369100, ""history_lookup_update_ns"": 1900, ""history_recurrences"": 1, ""history_updates"": 1, ""key_generation_ns"": 156400, ""loaded_history_keys"": 1, ""pending_history_keys"": 1, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 1, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 11}"
+cheap,repeated,43,2,ca_acs_v6_recurrence_aware,"{""admission_skips"": 11, ""candidate_entries"": 1, ""candidate_lookup_ns"": 5700, ""candidate_misses"": 1, ""computations"": 1, ""compute_ns"": 7500, ""estimated_compute_cost_ns"": 5580.0, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 0, ""history_flush_ns"": 0, ""history_load_ns"": 373100, ""history_lookup_update_ns"": 2400, ""history_recurrences"": 1, ""history_updates"": 1, ""key_generation_ns"": 129800, ""loaded_history_keys"": 1, ""pending_history_keys"": 1, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 1, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 11}"
+cheap,repeated,44,0,ca_acs_v6_recurrence_aware,"{""admission_skips"": 11, ""candidate_entries"": 1, ""candidate_lookup_ns"": 9800, ""candidate_misses"": 1, ""computations"": 1, ""compute_ns"": 7400, ""estimated_compute_cost_ns"": 5560.0, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 1, ""history_flush_ns"": 0, ""history_load_ns"": 715600, ""history_lookup_update_ns"": 2100, ""history_recurrences"": 0, ""history_updates"": 1, ""key_generation_ns"": 186700, ""loaded_history_keys"": 1, ""pending_history_keys"": 1, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 1, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 11}"
+cheap,repeated,44,1,ca_acs_v6_recurrence_aware,"{""admission_skips"": 11, ""candidate_entries"": 1, ""candidate_lookup_ns"": 6200, ""candidate_misses"": 1, ""computations"": 1, ""compute_ns"": 6600, ""estimated_compute_cost_ns"": 5400.0, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 0, ""history_flush_ns"": 0, ""history_load_ns"": 443700, ""history_lookup_update_ns"": 2400, ""history_recurrences"": 1, ""history_updates"": 1, ""key_generation_ns"": 149300, ""loaded_history_keys"": 1, ""pending_history_keys"": 1, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 1, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 11}"
+cheap,repeated,44,2,ca_acs_v6_recurrence_aware,"{""admission_skips"": 11, ""candidate_entries"": 1, ""candidate_lookup_ns"": 12300, ""candidate_misses"": 1, ""computations"": 1, ""compute_ns"": 8800, ""estimated_compute_cost_ns"": 5840.0, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 0, ""history_flush_ns"": 0, ""history_load_ns"": 529700, ""history_lookup_update_ns"": 2900, ""history_recurrences"": 1, ""history_updates"": 1, ""key_generation_ns"": 238200, ""loaded_history_keys"": 1, ""pending_history_keys"": 1, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 1, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 11}"
+cheap,slight_change,42,0,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 12, ""candidate_lookup_ns"": 5200, ""candidate_misses"": 12, ""computations"": 12, ""compute_ns"": 30200, ""estimated_compute_cost_ns"": 2420.7457996800003, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 12, ""history_flush_ns"": 0, ""history_load_ns"": 417100, ""history_lookup_update_ns"": 9200, ""history_recurrences"": 0, ""history_updates"": 12, ""key_generation_ns"": 144100, ""loaded_history_keys"": 12, ""pending_history_keys"": 12, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 12, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 0}"
+cheap,slight_change,1000045,1,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 12, ""candidate_lookup_ns"": 4400, ""candidate_misses"": 12, ""computations"": 12, ""compute_ns"": 28400, ""estimated_compute_cost_ns"": 2397.2357677056007, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 12, ""history_flush_ns"": 0, ""history_load_ns"": 320100, ""history_lookup_update_ns"": 23500, ""history_recurrences"": 0, ""history_updates"": 12, ""key_generation_ns"": 137900, ""loaded_history_keys"": 24, ""pending_history_keys"": 12, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 12, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 0}"
+cheap,slight_change,2000048,2,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 12, ""candidate_lookup_ns"": 6400, ""candidate_misses"": 12, ""computations"": 12, ""compute_ns"": 34900, ""estimated_compute_cost_ns"": 2680.7613501440005, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 12, ""history_flush_ns"": 0, ""history_load_ns"": 389700, ""history_lookup_update_ns"": 10000, ""history_recurrences"": 0, ""history_updates"": 12, ""key_generation_ns"": 184400, ""loaded_history_keys"": 36, ""pending_history_keys"": 12, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 12, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 0}"
+cheap,slight_change,43,0,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 12, ""candidate_lookup_ns"": 5400, ""candidate_misses"": 12, ""computations"": 12, ""compute_ns"": 36200, ""estimated_compute_cost_ns"": 2747.5078266880005, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 12, ""history_flush_ns"": 0, ""history_load_ns"": 440500, ""history_lookup_update_ns"": 10900, ""history_recurrences"": 0, ""history_updates"": 12, ""key_generation_ns"": 154100, ""loaded_history_keys"": 12, ""pending_history_keys"": 12, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 12, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 0}"
+cheap,slight_change,1000046,1,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 12, ""candidate_lookup_ns"": 6600, ""candidate_misses"": 12, ""computations"": 12, ""compute_ns"": 39700, ""estimated_compute_cost_ns"": 3142.8987863040006, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 12, ""history_flush_ns"": 0, ""history_load_ns"": 453400, ""history_lookup_update_ns"": 12500, ""history_recurrences"": 0, ""history_updates"": 12, ""key_generation_ns"": 177800, ""loaded_history_keys"": 24, ""pending_history_keys"": 12, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 12, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 0}"
+cheap,slight_change,2000049,2,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 12, ""candidate_lookup_ns"": 6200, ""candidate_misses"": 12, ""computations"": 12, ""compute_ns"": 36600, ""estimated_compute_cost_ns"": 2973.225084108801, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 12, ""history_flush_ns"": 0, ""history_load_ns"": 427400, ""history_lookup_update_ns"": 10500, ""history_recurrences"": 0, ""history_updates"": 12, ""key_generation_ns"": 168800, ""loaded_history_keys"": 36, ""pending_history_keys"": 12, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 12, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 0}"
+cheap,slight_change,44,0,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 12, ""candidate_lookup_ns"": 6200, ""candidate_misses"": 12, ""computations"": 12, ""compute_ns"": 38800, ""estimated_compute_cost_ns"": 3326.0770922496013, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 12, ""history_flush_ns"": 0, ""history_load_ns"": 461200, ""history_lookup_update_ns"": 13100, ""history_recurrences"": 0, ""history_updates"": 12, ""key_generation_ns"": 180700, ""loaded_history_keys"": 12, ""pending_history_keys"": 12, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 12, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 0}"
+cheap,slight_change,1000047,1,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 12, ""candidate_lookup_ns"": 5100, ""candidate_misses"": 12, ""computations"": 12, ""compute_ns"": 30800, ""estimated_compute_cost_ns"": 2607.5122466816006, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 12, ""history_flush_ns"": 0, ""history_load_ns"": 359200, ""history_lookup_update_ns"": 10200, ""history_recurrences"": 0, ""history_updates"": 12, ""key_generation_ns"": 145300, ""loaded_history_keys"": 24, ""pending_history_keys"": 12, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 12, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 0}"
+cheap,slight_change,2000050,2,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 12, ""candidate_lookup_ns"": 5000, ""candidate_misses"": 12, ""computations"": 12, ""compute_ns"": 32400, ""estimated_compute_cost_ns"": 2658.5953042432006, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 12, ""history_flush_ns"": 0, ""history_load_ns"": 385300, ""history_lookup_update_ns"": 9600, ""history_recurrences"": 0, ""history_updates"": 12, ""key_generation_ns"": 150200, ""loaded_history_keys"": 36, ""pending_history_keys"": 12, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 12, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 0}"
+cheap,unique,42,0,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 12, ""candidate_lookup_ns"": 5400, ""candidate_misses"": 12, ""computations"": 12, ""compute_ns"": 33100, ""estimated_compute_cost_ns"": 2655.502331084801, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 12, ""history_flush_ns"": 0, ""history_load_ns"": 436800, ""history_lookup_update_ns"": 10000, ""history_recurrences"": 0, ""history_updates"": 12, ""key_generation_ns"": 147900, ""loaded_history_keys"": 12, ""pending_history_keys"": 12, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 12, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 0}"
+cheap,unique,1000045,1,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 12, ""candidate_lookup_ns"": 5300, ""candidate_misses"": 12, ""computations"": 12, ""compute_ns"": 36600, ""estimated_compute_cost_ns"": 2989.049733120001, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 12, ""history_flush_ns"": 0, ""history_load_ns"": 387400, ""history_lookup_update_ns"": 10800, ""history_recurrences"": 0, ""history_updates"": 12, ""key_generation_ns"": 156800, ""loaded_history_keys"": 24, ""pending_history_keys"": 12, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 12, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 0}"
+cheap,unique,2000048,2,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 12, ""candidate_lookup_ns"": 6100, ""candidate_misses"": 12, ""computations"": 12, ""compute_ns"": 37800, ""estimated_compute_cost_ns"": 3071.748851712001, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 12, ""history_flush_ns"": 0, ""history_load_ns"": 434800, ""history_lookup_update_ns"": 10500, ""history_recurrences"": 0, ""history_updates"": 12, ""key_generation_ns"": 175200, ""loaded_history_keys"": 36, ""pending_history_keys"": 12, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 12, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 0}"
+cheap,unique,43,0,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 12, ""candidate_lookup_ns"": 5900, ""candidate_misses"": 12, ""computations"": 12, ""compute_ns"": 38600, ""estimated_compute_cost_ns"": 3127.0850334720008, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 12, ""history_flush_ns"": 0, ""history_load_ns"": 489100, ""history_lookup_update_ns"": 12100, ""history_recurrences"": 0, ""history_updates"": 12, ""key_generation_ns"": 166900, ""loaded_history_keys"": 12, ""pending_history_keys"": 12, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 12, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 0}"
+cheap,unique,1000046,1,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 12, ""candidate_lookup_ns"": 5700, ""candidate_misses"": 12, ""computations"": 12, ""compute_ns"": 37300, ""estimated_compute_cost_ns"": 2980.726013542401, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 12, ""history_flush_ns"": 0, ""history_load_ns"": 592700, ""history_lookup_update_ns"": 11400, ""history_recurrences"": 0, ""history_updates"": 12, ""key_generation_ns"": 183400, ""loaded_history_keys"": 24, ""pending_history_keys"": 12, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 12, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 0}"
+cheap,unique,2000049,2,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 12, ""candidate_lookup_ns"": 5500, ""candidate_misses"": 12, ""computations"": 12, ""compute_ns"": 33700, ""estimated_compute_cost_ns"": 2699.0660911104005, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 12, ""history_flush_ns"": 0, ""history_load_ns"": 418000, ""history_lookup_update_ns"": 9900, ""history_recurrences"": 0, ""history_updates"": 12, ""key_generation_ns"": 156100, ""loaded_history_keys"": 36, ""pending_history_keys"": 12, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 12, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 0}"
+cheap,unique,44,0,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 12, ""candidate_lookup_ns"": 5100, ""candidate_misses"": 12, ""computations"": 12, ""compute_ns"": 30800, ""estimated_compute_cost_ns"": 2507.1906279424006, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 12, ""history_flush_ns"": 0, ""history_load_ns"": 435000, ""history_lookup_update_ns"": 8800, ""history_recurrences"": 0, ""history_updates"": 12, ""key_generation_ns"": 139100, ""loaded_history_keys"": 12, ""pending_history_keys"": 12, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 12, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 0}"
+cheap,unique,1000047,1,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 12, ""candidate_lookup_ns"": 6200, ""candidate_misses"": 12, ""computations"": 12, ""compute_ns"": 49600, ""estimated_compute_cost_ns"": 3841.628950528001, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 12, ""history_flush_ns"": 0, ""history_load_ns"": 587700, ""history_lookup_update_ns"": 12800, ""history_recurrences"": 0, ""history_updates"": 12, ""key_generation_ns"": 178300, ""loaded_history_keys"": 24, ""pending_history_keys"": 12, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 12, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 0}"
+cheap,unique,2000050,2,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 12, ""candidate_lookup_ns"": 4600, ""candidate_misses"": 12, ""computations"": 12, ""compute_ns"": 30600, ""estimated_compute_cost_ns"": 2517.373069721601, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 12, ""history_flush_ns"": 0, ""history_load_ns"": 392800, ""history_lookup_update_ns"": 9100, ""history_recurrences"": 0, ""history_updates"": 12, ""key_generation_ns"": 140800, ""loaded_history_keys"": 36, ""pending_history_keys"": 12, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 12, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 0}"
+cheap,drift,42,0,ca_acs_v6_recurrence_aware,"{""admission_skips"": 5, ""candidate_entries"": 7, ""candidate_lookup_ns"": 10100, ""candidate_misses"": 7, ""computations"": 7, ""compute_ns"": 28900, ""estimated_compute_cost_ns"": 3952.398080000001, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 7, ""history_flush_ns"": 0, ""history_load_ns"": 657600, ""history_lookup_update_ns"": 8300, ""history_recurrences"": 0, ""history_updates"": 7, ""key_generation_ns"": 223700, ""loaded_history_keys"": 7, ""pending_history_keys"": 7, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 7, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 5}"
+cheap,drift,42,1,ca_acs_v6_recurrence_aware,"{""admission_skips"": 5, ""candidate_entries"": 7, ""candidate_lookup_ns"": 5900, ""candidate_misses"": 7, ""computations"": 7, ""compute_ns"": 19600, ""estimated_compute_cost_ns"": 3083.8924800000004, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 0, ""history_flush_ns"": 0, ""history_load_ns"": 346200, ""history_lookup_update_ns"": 6100, ""history_recurrences"": 7, ""history_updates"": 7, ""key_generation_ns"": 136200, ""loaded_history_keys"": 7, ""pending_history_keys"": 7, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 7, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 5}"
+cheap,drift,42,2,ca_acs_v6_recurrence_aware,"{""admission_skips"": 5, ""candidate_entries"": 7, ""candidate_lookup_ns"": 7000, ""candidate_misses"": 7, ""computations"": 7, ""compute_ns"": 24300, ""estimated_compute_cost_ns"": 3534.2118400000004, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 0, ""history_flush_ns"": 0, ""history_load_ns"": 528500, ""history_lookup_update_ns"": 7100, ""history_recurrences"": 7, ""history_updates"": 7, ""key_generation_ns"": 171600, ""loaded_history_keys"": 7, ""pending_history_keys"": 7, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 7, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 5}"
+cheap,drift,43,0,ca_acs_v6_recurrence_aware,"{""admission_skips"": 5, ""candidate_entries"": 7, ""candidate_lookup_ns"": 5400, ""candidate_misses"": 7, ""computations"": 7, ""compute_ns"": 18800, ""estimated_compute_cost_ns"": 3009.8918400000002, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 7, ""history_flush_ns"": 0, ""history_load_ns"": 419400, ""history_lookup_update_ns"": 5900, ""history_recurrences"": 0, ""history_updates"": 7, ""key_generation_ns"": 135700, ""loaded_history_keys"": 7, ""pending_history_keys"": 7, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 7, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 5}"
+cheap,drift,43,1,ca_acs_v6_recurrence_aware,"{""admission_skips"": 5, ""candidate_entries"": 7, ""candidate_lookup_ns"": 5300, ""candidate_misses"": 7, ""computations"": 7, ""compute_ns"": 17100, ""estimated_compute_cost_ns"": 2867.774720000001, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 0, ""history_flush_ns"": 0, ""history_load_ns"": 309600, ""history_lookup_update_ns"": 6400, ""history_recurrences"": 7, ""history_updates"": 7, ""key_generation_ns"": 120600, ""loaded_history_keys"": 7, ""pending_history_keys"": 7, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 7, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 5}"
+cheap,drift,43,2,ca_acs_v6_recurrence_aware,"{""admission_skips"": 5, ""candidate_entries"": 7, ""candidate_lookup_ns"": 7300, ""candidate_misses"": 7, ""computations"": 7, ""compute_ns"": 22800, ""estimated_compute_cost_ns"": 3438.105600000001, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 0, ""history_flush_ns"": 0, ""history_load_ns"": 460400, ""history_lookup_update_ns"": 7700, ""history_recurrences"": 7, ""history_updates"": 7, ""key_generation_ns"": 166200, ""loaded_history_keys"": 7, ""pending_history_keys"": 7, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 7, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 5}"
+cheap,drift,44,0,ca_acs_v6_recurrence_aware,"{""admission_skips"": 5, ""candidate_entries"": 7, ""candidate_lookup_ns"": 6400, ""candidate_misses"": 7, ""computations"": 7, ""compute_ns"": 21000, ""estimated_compute_cost_ns"": 3373.0444800000005, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 7, ""history_flush_ns"": 0, ""history_load_ns"": 409300, ""history_lookup_update_ns"": 8000, ""history_recurrences"": 0, ""history_updates"": 7, ""key_generation_ns"": 312300, ""loaded_history_keys"": 7, ""pending_history_keys"": 7, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 7, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 5}"
+cheap,drift,44,1,ca_acs_v6_recurrence_aware,"{""admission_skips"": 5, ""candidate_entries"": 7, ""candidate_lookup_ns"": 12100, ""candidate_misses"": 7, ""computations"": 7, ""compute_ns"": 39200, ""estimated_compute_cost_ns"": 4924.234240000001, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 0, ""history_flush_ns"": 0, ""history_load_ns"": 967200, ""history_lookup_update_ns"": 11400, ""history_recurrences"": 7, ""history_updates"": 7, ""key_generation_ns"": 281200, ""loaded_history_keys"": 7, ""pending_history_keys"": 7, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 7, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 5}"
+cheap,drift,44,2,ca_acs_v6_recurrence_aware,"{""admission_skips"": 5, ""candidate_entries"": 7, ""candidate_lookup_ns"": 9100, ""candidate_misses"": 7, ""computations"": 7, ""compute_ns"": 31000, ""estimated_compute_cost_ns"": 4369.08288, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 0, ""history_flush_ns"": 0, ""history_load_ns"": 459900, ""history_lookup_update_ns"": 9600, ""history_recurrences"": 7, ""history_updates"": 7, ""key_generation_ns"": 211100, ""loaded_history_keys"": 7, ""pending_history_keys"": 7, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 7, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 5}"
+medium,repeated,42,0,ca_acs_v6_recurrence_aware,"{""admission_skips"": 11, ""candidate_entries"": 1, ""candidate_lookup_ns"": 7700, ""candidate_misses"": 1, ""computations"": 1, ""compute_ns"": 232300, ""estimated_compute_cost_ns"": 268220.0, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 1, ""history_flush_ns"": 0, ""history_load_ns"": 492300, ""history_lookup_update_ns"": 1900, ""history_recurrences"": 0, ""history_updates"": 1, ""key_generation_ns"": 153800, ""loaded_history_keys"": 1, ""pending_history_keys"": 1, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 1, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 11}"
+medium,repeated,42,1,ca_acs_v6_recurrence_aware,"{""admission_skips"": 11, ""candidate_entries"": 1, ""candidate_lookup_ns"": 7700, ""candidate_misses"": 1, ""computations"": 1, ""compute_ns"": 303100, ""estimated_compute_cost_ns"": 282380.0, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 0, ""history_flush_ns"": 0, ""history_load_ns"": 389600, ""history_lookup_update_ns"": 2200, ""history_recurrences"": 1, ""history_updates"": 1, ""key_generation_ns"": 183500, ""loaded_history_keys"": 1, ""pending_history_keys"": 1, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 1, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 11}"
+medium,repeated,42,2,ca_acs_v6_recurrence_aware,"{""admission_skips"": 11, ""candidate_entries"": 1, ""candidate_lookup_ns"": 6500, ""candidate_misses"": 1, ""computations"": 1, ""compute_ns"": 215600, ""estimated_compute_cost_ns"": 264880.0, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 0, ""history_flush_ns"": 0, ""history_load_ns"": 322700, ""history_lookup_update_ns"": 1800, ""history_recurrences"": 1, ""history_updates"": 1, ""key_generation_ns"": 135700, ""loaded_history_keys"": 1, ""pending_history_keys"": 1, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 1, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 11}"
+medium,repeated,43,0,ca_acs_v6_recurrence_aware,"{""admission_skips"": 11, ""candidate_entries"": 1, ""candidate_lookup_ns"": 8100, ""candidate_misses"": 1, ""computations"": 1, ""compute_ns"": 256000, ""estimated_compute_cost_ns"": 272960.0, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 1, ""history_flush_ns"": 0, ""history_load_ns"": 509900, ""history_lookup_update_ns"": 1700, ""history_recurrences"": 0, ""history_updates"": 1, ""key_generation_ns"": 163400, ""loaded_history_keys"": 1, ""pending_history_keys"": 1, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 1, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 11}"
+medium,repeated,43,1,ca_acs_v6_recurrence_aware,"{""admission_skips"": 11, ""candidate_entries"": 1, ""candidate_lookup_ns"": 7400, ""candidate_misses"": 1, ""computations"": 1, ""compute_ns"": 239100, ""estimated_compute_cost_ns"": 269580.0, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 0, ""history_flush_ns"": 0, ""history_load_ns"": 747000, ""history_lookup_update_ns"": 2300, ""history_recurrences"": 1, ""history_updates"": 1, ""key_generation_ns"": 172900, ""loaded_history_keys"": 1, ""pending_history_keys"": 1, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 1, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 11}"
+medium,repeated,43,2,ca_acs_v6_recurrence_aware,"{""admission_skips"": 11, ""candidate_entries"": 1, ""candidate_lookup_ns"": 6500, ""candidate_misses"": 1, ""computations"": 1, ""compute_ns"": 218100, ""estimated_compute_cost_ns"": 265380.0, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 0, ""history_flush_ns"": 0, ""history_load_ns"": 375100, ""history_lookup_update_ns"": 1800, ""history_recurrences"": 1, ""history_updates"": 1, ""key_generation_ns"": 143200, ""loaded_history_keys"": 1, ""pending_history_keys"": 1, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 1, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 11}"
+medium,repeated,44,0,ca_acs_v6_recurrence_aware,"{""admission_skips"": 11, ""candidate_entries"": 1, ""candidate_lookup_ns"": 10400, ""candidate_misses"": 1, ""computations"": 1, ""compute_ns"": 370300, ""estimated_compute_cost_ns"": 295820.0, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 1, ""history_flush_ns"": 0, ""history_load_ns"": 681300, ""history_lookup_update_ns"": 2200, ""history_recurrences"": 0, ""history_updates"": 1, ""key_generation_ns"": 212200, ""loaded_history_keys"": 1, ""pending_history_keys"": 1, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 1, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 11}"
+medium,repeated,44,1,ca_acs_v6_recurrence_aware,"{""admission_skips"": 11, ""candidate_entries"": 1, ""candidate_lookup_ns"": 6200, ""candidate_misses"": 1, ""computations"": 1, ""compute_ns"": 206100, ""estimated_compute_cost_ns"": 262980.0, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 0, ""history_flush_ns"": 0, ""history_load_ns"": 358000, ""history_lookup_update_ns"": 1500, ""history_recurrences"": 1, ""history_updates"": 1, ""key_generation_ns"": 125200, ""loaded_history_keys"": 1, ""pending_history_keys"": 1, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 1, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 11}"
+medium,repeated,44,2,ca_acs_v6_recurrence_aware,"{""admission_skips"": 11, ""candidate_entries"": 1, ""candidate_lookup_ns"": 9100, ""candidate_misses"": 1, ""computations"": 1, ""compute_ns"": 311700, ""estimated_compute_cost_ns"": 284100.0, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 0, ""history_flush_ns"": 0, ""history_load_ns"": 419400, ""history_lookup_update_ns"": 2600, ""history_recurrences"": 1, ""history_updates"": 1, ""key_generation_ns"": 189400, ""loaded_history_keys"": 1, ""pending_history_keys"": 1, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 1, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 11}"
+medium,slight_change,42,0,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 12, ""candidate_lookup_ns"": 5100, ""candidate_misses"": 12, ""computations"": 12, ""compute_ns"": 2398100, ""estimated_compute_cost_ns"": 204732.61014302727, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 12, ""history_flush_ns"": 0, ""history_load_ns"": 699100, ""history_lookup_update_ns"": 10000, ""history_recurrences"": 0, ""history_updates"": 12, ""key_generation_ns"": 137800, ""loaded_history_keys"": 12, ""pending_history_keys"": 12, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 12, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 0}"
+medium,slight_change,1000045,1,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 12, ""candidate_lookup_ns"": 4700, ""candidate_misses"": 12, ""computations"": 12, ""compute_ns"": 2398100, ""estimated_compute_cost_ns"": 203942.11016007687, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 12, ""history_flush_ns"": 0, ""history_load_ns"": 375700, ""history_lookup_update_ns"": 11100, ""history_recurrences"": 0, ""history_updates"": 12, ""key_generation_ns"": 146500, ""loaded_history_keys"": 24, ""pending_history_keys"": 12, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 12, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 0}"
+medium,slight_change,2000048,2,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 12, ""candidate_lookup_ns"": 4700, ""candidate_misses"": 12, ""computations"": 12, ""compute_ns"": 2488600, ""estimated_compute_cost_ns"": 211356.34796707844, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 12, ""history_flush_ns"": 0, ""history_load_ns"": 405900, ""history_lookup_update_ns"": 9400, ""history_recurrences"": 0, ""history_updates"": 12, ""key_generation_ns"": 153200, ""loaded_history_keys"": 36, ""pending_history_keys"": 12, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 12, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 0}"
+medium,slight_change,43,0,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 12, ""candidate_lookup_ns"": 5100, ""candidate_misses"": 12, ""computations"": 12, ""compute_ns"": 2660100, ""estimated_compute_cost_ns"": 213502.62604308483, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 12, ""history_flush_ns"": 0, ""history_load_ns"": 549700, ""history_lookup_update_ns"": 10100, ""history_recurrences"": 0, ""history_updates"": 12, ""key_generation_ns"": 155700, ""loaded_history_keys"": 12, ""pending_history_keys"": 12, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 12, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 0}"
+medium,slight_change,1000046,1,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 12, ""candidate_lookup_ns"": 10000, ""candidate_misses"": 12, ""computations"": 12, ""compute_ns"": 3842500, ""estimated_compute_cost_ns"": 314797.2222787584, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 12, ""history_flush_ns"": 0, ""history_load_ns"": 605600, ""history_lookup_update_ns"": 23200, ""history_recurrences"": 0, ""history_updates"": 12, ""key_generation_ns"": 403500, ""loaded_history_keys"": 24, ""pending_history_keys"": 12, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 12, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 0}"
+medium,slight_change,2000049,2,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 12, ""candidate_lookup_ns"": 5100, ""candidate_misses"": 12, ""computations"": 12, ""compute_ns"": 2437300, ""estimated_compute_cost_ns"": 206182.07174164485, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 12, ""history_flush_ns"": 0, ""history_load_ns"": 462200, ""history_lookup_update_ns"": 9600, ""history_recurrences"": 0, ""history_updates"": 12, ""key_generation_ns"": 141600, ""loaded_history_keys"": 36, ""pending_history_keys"": 12, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 12, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 0}"
+medium,slight_change,44,0,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 12, ""candidate_lookup_ns"": 5500, ""candidate_misses"": 12, ""computations"": 12, ""compute_ns"": 2644100, ""estimated_compute_cost_ns"": 222718.9816365057, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 12, ""history_flush_ns"": 0, ""history_load_ns"": 443100, ""history_lookup_update_ns"": 10900, ""history_recurrences"": 0, ""history_updates"": 12, ""key_generation_ns"": 153900, ""loaded_history_keys"": 12, ""pending_history_keys"": 12, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 12, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 0}"
+medium,slight_change,1000047,1,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 12, ""candidate_lookup_ns"": 4600, ""candidate_misses"": 12, ""computations"": 12, ""compute_ns"": 2390800, ""estimated_compute_cost_ns"": 204347.96666716164, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 12, ""history_flush_ns"": 0, ""history_load_ns"": 485100, ""history_lookup_update_ns"": 10100, ""history_recurrences"": 0, ""history_updates"": 12, ""key_generation_ns"": 143600, ""loaded_history_keys"": 24, ""pending_history_keys"": 12, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 12, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 0}"
+medium,slight_change,2000050,2,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 12, ""candidate_lookup_ns"": 6800, ""candidate_misses"": 12, ""computations"": 12, ""compute_ns"": 3196300, ""estimated_compute_cost_ns"": 253435.90290104327, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 12, ""history_flush_ns"": 0, ""history_load_ns"": 528200, ""history_lookup_update_ns"": 12200, ""history_recurrences"": 0, ""history_updates"": 12, ""key_generation_ns"": 179300, ""loaded_history_keys"": 36, ""pending_history_keys"": 12, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 12, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 0}"
+medium,unique,42,0,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 12, ""candidate_lookup_ns"": 7800, ""candidate_misses"": 12, ""computations"": 12, ""compute_ns"": 3844000, ""estimated_compute_cost_ns"": 317890.03369349125, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 12, ""history_flush_ns"": 0, ""history_load_ns"": 523600, ""history_lookup_update_ns"": 15100, ""history_recurrences"": 0, ""history_updates"": 12, ""key_generation_ns"": 203000, ""loaded_history_keys"": 12, ""pending_history_keys"": 12, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 12, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 0}"
+medium,unique,1000045,1,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 12, ""candidate_lookup_ns"": 5200, ""candidate_misses"": 12, ""computations"": 12, ""compute_ns"": 2529300, ""estimated_compute_cost_ns"": 220136.31486607363, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 12, ""history_flush_ns"": 0, ""history_load_ns"": 362300, ""history_lookup_update_ns"": 11800, ""history_recurrences"": 0, ""history_updates"": 12, ""key_generation_ns"": 163300, ""loaded_history_keys"": 24, ""pending_history_keys"": 12, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 12, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 0}"
+medium,unique,2000048,2,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 12, ""candidate_lookup_ns"": 7500, ""candidate_misses"": 12, ""computations"": 12, ""compute_ns"": 3848200, ""estimated_compute_cost_ns"": 301012.4088619009, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 12, ""history_flush_ns"": 0, ""history_load_ns"": 558100, ""history_lookup_update_ns"": 14800, ""history_recurrences"": 0, ""history_updates"": 12, ""key_generation_ns"": 225800, ""loaded_history_keys"": 36, ""pending_history_keys"": 12, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 12, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 0}"
+medium,unique,43,0,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 12, ""candidate_lookup_ns"": 4900, ""candidate_misses"": 12, ""computations"": 12, ""compute_ns"": 2500500, ""estimated_compute_cost_ns"": 204678.35286773765, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 12, ""history_flush_ns"": 0, ""history_load_ns"": 464300, ""history_lookup_update_ns"": 9900, ""history_recurrences"": 0, ""history_updates"": 12, ""key_generation_ns"": 147900, ""loaded_history_keys"": 12, ""pending_history_keys"": 12, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 12, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 0}"
+medium,unique,1000046,1,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 12, ""candidate_lookup_ns"": 8400, ""candidate_misses"": 12, ""computations"": 12, ""compute_ns"": 4231600, ""estimated_compute_cost_ns"": 334237.301157888, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 12, ""history_flush_ns"": 0, ""history_load_ns"": 332600, ""history_lookup_update_ns"": 17700, ""history_recurrences"": 0, ""history_updates"": 12, ""key_generation_ns"": 234000, ""loaded_history_keys"": 24, ""pending_history_keys"": 12, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 12, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 0}"
+medium,unique,2000049,2,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 12, ""candidate_lookup_ns"": 4700, ""candidate_misses"": 12, ""computations"": 12, ""compute_ns"": 2324500, ""estimated_compute_cost_ns"": 198935.09219082247, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 12, ""history_flush_ns"": 0, ""history_load_ns"": 352500, ""history_lookup_update_ns"": 9500, ""history_recurrences"": 0, ""history_updates"": 12, ""key_generation_ns"": 130600, ""loaded_history_keys"": 36, ""pending_history_keys"": 12, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 12, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 0}"
+medium,unique,44,0,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 12, ""candidate_lookup_ns"": 8700, ""candidate_misses"": 12, ""computations"": 12, ""compute_ns"": 4183000, ""estimated_compute_cost_ns"": 345556.1452052481, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 12, ""history_flush_ns"": 0, ""history_load_ns"": 599800, ""history_lookup_update_ns"": 15500, ""history_recurrences"": 0, ""history_updates"": 12, ""key_generation_ns"": 229200, ""loaded_history_keys"": 12, ""pending_history_keys"": 12, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 12, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 0}"
+medium,unique,1000047,1,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 12, ""candidate_lookup_ns"": 4300, ""candidate_misses"": 12, ""computations"": 12, ""compute_ns"": 2357900, ""estimated_compute_cost_ns"": 201354.16119500806, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 12, ""history_flush_ns"": 0, ""history_load_ns"": 324500, ""history_lookup_update_ns"": 9900, ""history_recurrences"": 0, ""history_updates"": 12, ""key_generation_ns"": 126200, ""loaded_history_keys"": 24, ""pending_history_keys"": 12, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 12, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 0}"
+medium,unique,2000050,2,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 12, ""candidate_lookup_ns"": 7600, ""candidate_misses"": 12, ""computations"": 12, ""compute_ns"": 3907100, ""estimated_compute_cost_ns"": 310493.1082993665, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 12, ""history_flush_ns"": 0, ""history_load_ns"": 636100, ""history_lookup_update_ns"": 15500, ""history_recurrences"": 0, ""history_updates"": 12, ""key_generation_ns"": 231500, ""loaded_history_keys"": 36, ""pending_history_keys"": 12, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 12, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 0}"
+medium,drift,42,0,ca_acs_v6_recurrence_aware,"{""admission_skips"": 5, ""candidate_entries"": 7, ""candidate_lookup_ns"": 9800, ""candidate_misses"": 7, ""computations"": 7, ""compute_ns"": 2264400, ""estimated_compute_cost_ns"": 311964.3072, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 7, ""history_flush_ns"": 0, ""history_load_ns"": 593900, ""history_lookup_update_ns"": 8600, ""history_recurrences"": 0, ""history_updates"": 7, ""key_generation_ns"": 206400, ""loaded_history_keys"": 7, ""pending_history_keys"": 7, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 7, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 5}"
+medium,drift,42,1,ca_acs_v6_recurrence_aware,"{""admission_skips"": 5, ""candidate_entries"": 7, ""candidate_lookup_ns"": 6000, ""candidate_misses"": 7, ""computations"": 7, ""compute_ns"": 1436200, ""estimated_compute_cost_ns"": 218362.23360000004, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 0, ""history_flush_ns"": 0, ""history_load_ns"": 451500, ""history_lookup_update_ns"": 6100, ""history_recurrences"": 7, ""history_updates"": 7, ""key_generation_ns"": 127800, ""loaded_history_keys"": 7, ""pending_history_keys"": 7, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 7, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 5}"
+medium,drift,42,2,ca_acs_v6_recurrence_aware,"{""admission_skips"": 5, ""candidate_entries"": 7, ""candidate_lookup_ns"": 5400, ""candidate_misses"": 7, ""computations"": 7, ""compute_ns"": 1385800, ""estimated_compute_cost_ns"": 213849.79200000002, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 0, ""history_flush_ns"": 0, ""history_load_ns"": 386200, ""history_lookup_update_ns"": 6900, ""history_recurrences"": 7, ""history_updates"": 7, ""key_generation_ns"": 138200, ""loaded_history_keys"": 7, ""pending_history_keys"": 7, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 7, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 5}"
+medium,drift,43,0,ca_acs_v6_recurrence_aware,"{""admission_skips"": 5, ""candidate_entries"": 7, ""candidate_lookup_ns"": 6600, ""candidate_misses"": 7, ""computations"": 7, ""compute_ns"": 1553600, ""estimated_compute_cost_ns"": 233509.54496000003, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 7, ""history_flush_ns"": 0, ""history_load_ns"": 446100, ""history_lookup_update_ns"": 13900, ""history_recurrences"": 0, ""history_updates"": 7, ""key_generation_ns"": 143100, ""loaded_history_keys"": 7, ""pending_history_keys"": 7, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 7, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 5}"
+medium,drift,43,1,ca_acs_v6_recurrence_aware,"{""admission_skips"": 5, ""candidate_entries"": 7, ""candidate_lookup_ns"": 5300, ""candidate_misses"": 7, ""computations"": 7, ""compute_ns"": 1365800, ""estimated_compute_cost_ns"": 212932.08960000004, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 0, ""history_flush_ns"": 0, ""history_load_ns"": 419200, ""history_lookup_update_ns"": 6500, ""history_recurrences"": 7, ""history_updates"": 7, ""key_generation_ns"": 124200, ""loaded_history_keys"": 7, ""pending_history_keys"": 7, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 7, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 5}"
+medium,drift,43,2,ca_acs_v6_recurrence_aware,"{""admission_skips"": 5, ""candidate_entries"": 7, ""candidate_lookup_ns"": 5600, ""candidate_misses"": 7, ""computations"": 7, ""compute_ns"": 1365300, ""estimated_compute_cost_ns"": 212615.38816000003, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 0, ""history_flush_ns"": 0, ""history_load_ns"": 312600, ""history_lookup_update_ns"": 6600, ""history_recurrences"": 7, ""history_updates"": 7, ""key_generation_ns"": 125300, ""loaded_history_keys"": 7, ""pending_history_keys"": 7, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 7, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 5}"
+medium,drift,44,0,ca_acs_v6_recurrence_aware,"{""admission_skips"": 5, ""candidate_entries"": 7, ""candidate_lookup_ns"": 6800, ""candidate_misses"": 7, ""computations"": 7, ""compute_ns"": 1571900, ""estimated_compute_cost_ns"": 231382.83648000006, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 7, ""history_flush_ns"": 0, ""history_load_ns"": 463100, ""history_lookup_update_ns"": 6700, ""history_recurrences"": 0, ""history_updates"": 7, ""key_generation_ns"": 153700, ""loaded_history_keys"": 7, ""pending_history_keys"": 7, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 7, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 5}"
+medium,drift,44,1,ca_acs_v6_recurrence_aware,"{""admission_skips"": 5, ""candidate_entries"": 7, ""candidate_lookup_ns"": 5000, ""candidate_misses"": 7, ""computations"": 7, ""compute_ns"": 1367900, ""estimated_compute_cost_ns"": 212970.51776000002, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 0, ""history_flush_ns"": 0, ""history_load_ns"": 350400, ""history_lookup_update_ns"": 6300, ""history_recurrences"": 7, ""history_updates"": 7, ""key_generation_ns"": 134900, ""loaded_history_keys"": 7, ""pending_history_keys"": 7, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 7, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 5}"
+medium,drift,44,2,ca_acs_v6_recurrence_aware,"{""admission_skips"": 5, ""candidate_entries"": 7, ""candidate_lookup_ns"": 5300, ""candidate_misses"": 7, ""computations"": 7, ""compute_ns"": 1372300, ""estimated_compute_cost_ns"": 213200.11392000003, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 0, ""history_flush_ns"": 0, ""history_load_ns"": 318900, ""history_lookup_update_ns"": 6300, ""history_recurrences"": 7, ""history_updates"": 7, ""key_generation_ns"": 122800, ""loaded_history_keys"": 7, ""pending_history_keys"": 7, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 7, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 5}"
+expensive,repeated,42,0,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 1, ""candidate_lookup_ns"": 10600, ""candidate_misses"": 1, ""computations"": 1, ""compute_ns"": 17727000, ""estimated_compute_cost_ns"": 15213720.0, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 6806720.0, ""evictions"": 0, ""history_first_seen"": 1, ""history_flush_ns"": 0, ""history_load_ns"": 400500, ""history_lookup_update_ns"": 1600, ""history_recurrences"": 0, ""history_updates"": 1, ""key_generation_ns"": 201800, ""loaded_history_keys"": 1, ""pending_history_keys"": 1, ""persisted_keys"": 1, ""persistent_admissions"": 1, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 1, ""persistent_probes"": 0, ""persistent_write_ns"": 6033600, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 11}"
+expensive,repeated,42,1,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 1, ""candidate_lookup_ns"": 8000, ""candidate_misses"": 1, ""computations"": 0, ""compute_ns"": 0, ""estimated_compute_cost_ns"": 14585400.0, ""estimated_lookup_cost_ns"": 2606660.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 0, ""history_flush_ns"": 0, ""history_load_ns"": 451700, ""history_lookup_update_ns"": 2100, ""history_recurrences"": 1, ""history_updates"": 1, ""key_generation_ns"": 171800, ""loaded_history_keys"": 1, ""pending_history_keys"": 1, ""persisted_keys"": 1, ""persistent_admissions"": 0, ""persistent_hits"": 1, ""persistent_lookup_ns"": 1033300, ""persistent_misses"": 0, ""persistent_probe_skips"": 0, ""persistent_probes"": 1, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 1, ""requests"": 12, ""session_hits"": 11}"
+expensive,repeated,42,2,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 1, ""candidate_lookup_ns"": 10600, ""candidate_misses"": 1, ""computations"": 0, ""compute_ns"": 0, ""estimated_compute_cost_ns"": 14585400.0, ""estimated_lookup_cost_ns"": 2645140.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 0, ""history_flush_ns"": 0, ""history_load_ns"": 569800, ""history_lookup_update_ns"": 2400, ""history_recurrences"": 1, ""history_updates"": 1, ""key_generation_ns"": 224200, ""loaded_history_keys"": 1, ""pending_history_keys"": 1, ""persisted_keys"": 1, ""persistent_admissions"": 0, ""persistent_hits"": 1, ""persistent_lookup_ns"": 1225700, ""persistent_misses"": 0, ""persistent_probe_skips"": 0, ""persistent_probes"": 1, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 1, ""requests"": 12, ""session_hits"": 11}"
+expensive,repeated,43,0,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 1, ""candidate_lookup_ns"": 13800, ""candidate_misses"": 1, ""computations"": 1, ""compute_ns"": 16721200, ""estimated_compute_cost_ns"": 15012560.0, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 6838160.0, ""evictions"": 0, ""history_first_seen"": 1, ""history_flush_ns"": 0, ""history_load_ns"": 543300, ""history_lookup_update_ns"": 2200, ""history_recurrences"": 0, ""history_updates"": 1, ""key_generation_ns"": 327000, ""loaded_history_keys"": 1, ""pending_history_keys"": 1, ""persisted_keys"": 1, ""persistent_admissions"": 1, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 1, ""persistent_probes"": 0, ""persistent_write_ns"": 6190800, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 11}"
+expensive,repeated,43,1,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 1, ""candidate_lookup_ns"": 8600, ""candidate_misses"": 1, ""computations"": 0, ""compute_ns"": 0, ""estimated_compute_cost_ns"": 14585400.0, ""estimated_lookup_cost_ns"": 2666660.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 0, ""history_flush_ns"": 0, ""history_load_ns"": 596700, ""history_lookup_update_ns"": 4500, ""history_recurrences"": 1, ""history_updates"": 1, ""key_generation_ns"": 269900, ""loaded_history_keys"": 1, ""pending_history_keys"": 1, ""persisted_keys"": 1, ""persistent_admissions"": 0, ""persistent_hits"": 1, ""persistent_lookup_ns"": 1333300, ""persistent_misses"": 0, ""persistent_probe_skips"": 0, ""persistent_probes"": 1, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 1, ""requests"": 12, ""session_hits"": 11}"
+expensive,repeated,43,2,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 1, ""candidate_lookup_ns"": 7800, ""candidate_misses"": 1, ""computations"": 0, ""compute_ns"": 0, ""estimated_compute_cost_ns"": 14585400.0, ""estimated_lookup_cost_ns"": 2763200.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 0, ""history_flush_ns"": 0, ""history_load_ns"": 502100, ""history_lookup_update_ns"": 2300, ""history_recurrences"": 1, ""history_updates"": 1, ""key_generation_ns"": 192300, ""loaded_history_keys"": 1, ""pending_history_keys"": 1, ""persisted_keys"": 1, ""persistent_admissions"": 0, ""persistent_hits"": 1, ""persistent_lookup_ns"": 1816000, ""persistent_misses"": 0, ""persistent_probe_skips"": 0, ""persistent_probes"": 1, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 1, ""requests"": 12, ""session_hits"": 11}"
+expensive,repeated,44,0,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 1, ""candidate_lookup_ns"": 8900, ""candidate_misses"": 1, ""computations"": 1, ""compute_ns"": 14945200, ""estimated_compute_cost_ns"": 14657360.0, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 6862380.0, ""evictions"": 0, ""history_first_seen"": 1, ""history_flush_ns"": 0, ""history_load_ns"": 430300, ""history_lookup_update_ns"": 1600, ""history_recurrences"": 0, ""history_updates"": 1, ""key_generation_ns"": 193500, ""loaded_history_keys"": 1, ""pending_history_keys"": 1, ""persisted_keys"": 1, ""persistent_admissions"": 1, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 1, ""persistent_probes"": 0, ""persistent_write_ns"": 6311900, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 11}"
+expensive,repeated,44,1,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 1, ""candidate_lookup_ns"": 7000, ""candidate_misses"": 1, ""computations"": 0, ""compute_ns"": 0, ""estimated_compute_cost_ns"": 14585400.0, ""estimated_lookup_cost_ns"": 2584080.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 0, ""history_flush_ns"": 0, ""history_load_ns"": 427200, ""history_lookup_update_ns"": 2100, ""history_recurrences"": 1, ""history_updates"": 1, ""key_generation_ns"": 166100, ""loaded_history_keys"": 1, ""pending_history_keys"": 1, ""persisted_keys"": 1, ""persistent_admissions"": 0, ""persistent_hits"": 1, ""persistent_lookup_ns"": 920400, ""persistent_misses"": 0, ""persistent_probe_skips"": 0, ""persistent_probes"": 1, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 1, ""requests"": 12, ""session_hits"": 11}"
+expensive,repeated,44,2,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 1, ""candidate_lookup_ns"": 10900, ""candidate_misses"": 1, ""computations"": 0, ""compute_ns"": 0, ""estimated_compute_cost_ns"": 14585400.0, ""estimated_lookup_cost_ns"": 2657060.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 0, ""history_flush_ns"": 0, ""history_load_ns"": 585200, ""history_lookup_update_ns"": 3600, ""history_recurrences"": 1, ""history_updates"": 1, ""key_generation_ns"": 230000, ""loaded_history_keys"": 1, ""pending_history_keys"": 1, ""persisted_keys"": 1, ""persistent_admissions"": 0, ""persistent_hits"": 1, ""persistent_lookup_ns"": 1285300, ""persistent_misses"": 0, ""persistent_probe_skips"": 0, ""persistent_probes"": 1, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 1, ""requests"": 12, ""session_hits"": 11}"
+expensive,slight_change,42,0,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 12, ""candidate_lookup_ns"": 7200, ""candidate_misses"": 12, ""computations"": 12, ""compute_ns"": 189323200, ""estimated_compute_cost_ns"": 15428604.776340688, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 12, ""history_flush_ns"": 0, ""history_load_ns"": 437900, ""history_lookup_update_ns"": 14200, ""history_recurrences"": 0, ""history_updates"": 12, ""key_generation_ns"": 228100, ""loaded_history_keys"": 12, ""pending_history_keys"": 12, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 12, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 0}"
+expensive,slight_change,1000045,1,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 12, ""candidate_lookup_ns"": 9000, ""candidate_misses"": 12, ""computations"": 12, ""compute_ns"": 190014500, ""estimated_compute_cost_ns"": 15263947.7833257, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 12, ""history_flush_ns"": 0, ""history_load_ns"": 468700, ""history_lookup_update_ns"": 19900, ""history_recurrences"": 0, ""history_updates"": 12, ""key_generation_ns"": 297500, ""loaded_history_keys"": 24, ""pending_history_keys"": 12, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 12, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 0}"
+expensive,slight_change,2000048,2,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 12, ""candidate_lookup_ns"": 18500, ""candidate_misses"": 12, ""computations"": 12, ""compute_ns"": 182899300, ""estimated_compute_cost_ns"": 14790329.044435766, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 12, ""history_flush_ns"": 0, ""history_load_ns"": 537600, ""history_lookup_update_ns"": 17400, ""history_recurrences"": 0, ""history_updates"": 12, ""key_generation_ns"": 256900, ""loaded_history_keys"": 36, ""pending_history_keys"": 12, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 12, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 0}"
+expensive,slight_change,43,0,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 12, ""candidate_lookup_ns"": 7500, ""candidate_misses"": 12, ""computations"": 12, ""compute_ns"": 184834500, ""estimated_compute_cost_ns"": 15115614.264358096, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 12, ""history_flush_ns"": 0, ""history_load_ns"": 459200, ""history_lookup_update_ns"": 15200, ""history_recurrences"": 0, ""history_updates"": 12, ""key_generation_ns"": 242400, ""loaded_history_keys"": 12, ""pending_history_keys"": 12, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 12, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 0}"
+expensive,slight_change,1000046,1,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 12, ""candidate_lookup_ns"": 6800, ""candidate_misses"": 12, ""computations"": 12, ""compute_ns"": 169512300, ""estimated_compute_cost_ns"": 13802955.55446211, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 12, ""history_flush_ns"": 0, ""history_load_ns"": 592100, ""history_lookup_update_ns"": 17900, ""history_recurrences"": 0, ""history_updates"": 12, ""key_generation_ns"": 255600, ""loaded_history_keys"": 24, ""pending_history_keys"": 12, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 12, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 0}"
+expensive,slight_change,2000049,2,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 12, ""candidate_lookup_ns"": 7700, ""candidate_misses"": 12, ""computations"": 12, ""compute_ns"": 178338000, ""estimated_compute_cost_ns"": 14708387.774121167, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 12, ""history_flush_ns"": 0, ""history_load_ns"": 407800, ""history_lookup_update_ns"": 16900, ""history_recurrences"": 0, ""history_updates"": 12, ""key_generation_ns"": 241400, ""loaded_history_keys"": 36, ""pending_history_keys"": 12, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 12, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 0}"
+expensive,slight_change,44,0,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 12, ""candidate_lookup_ns"": 7700, ""candidate_misses"": 12, ""computations"": 12, ""compute_ns"": 177072100, ""estimated_compute_cost_ns"": 14511628.985594269, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 12, ""history_flush_ns"": 0, ""history_load_ns"": 453300, ""history_lookup_update_ns"": 16900, ""history_recurrences"": 0, ""history_updates"": 12, ""key_generation_ns"": 241200, ""loaded_history_keys"": 12, ""pending_history_keys"": 12, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 12, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 0}"
+expensive,slight_change,1000047,1,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 12, ""candidate_lookup_ns"": 7900, ""candidate_misses"": 12, ""computations"": 12, ""compute_ns"": 181204900, ""estimated_compute_cost_ns"": 14602218.182121065, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 12, ""history_flush_ns"": 0, ""history_load_ns"": 411700, ""history_lookup_update_ns"": 16600, ""history_recurrences"": 0, ""history_updates"": 12, ""key_generation_ns"": 242700, ""loaded_history_keys"": 24, ""pending_history_keys"": 12, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 12, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 0}"
+expensive,slight_change,2000050,2,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 12, ""candidate_lookup_ns"": 8200, ""candidate_misses"": 12, ""computations"": 12, ""compute_ns"": 188167100, ""estimated_compute_cost_ns"": 15543757.56356117, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 12, ""history_flush_ns"": 0, ""history_load_ns"": 533100, ""history_lookup_update_ns"": 21900, ""history_recurrences"": 0, ""history_updates"": 12, ""key_generation_ns"": 306300, ""loaded_history_keys"": 36, ""pending_history_keys"": 12, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 12, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 0}"
+expensive,unique,42,0,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 12, ""candidate_lookup_ns"": 8500, ""candidate_misses"": 12, ""computations"": 12, ""compute_ns"": 178769500, ""estimated_compute_cost_ns"": 14775321.64616438, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 12, ""history_flush_ns"": 0, ""history_load_ns"": 593200, ""history_lookup_update_ns"": 13600, ""history_recurrences"": 0, ""history_updates"": 12, ""key_generation_ns"": 233600, ""loaded_history_keys"": 12, ""pending_history_keys"": 12, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 12, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 0}"
+expensive,unique,1000045,1,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 12, ""candidate_lookup_ns"": 8000, ""candidate_misses"": 12, ""computations"": 12, ""compute_ns"": 182328300, ""estimated_compute_cost_ns"": 15026856.105594473, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 12, ""history_flush_ns"": 0, ""history_load_ns"": 464200, ""history_lookup_update_ns"": 17700, ""history_recurrences"": 0, ""history_updates"": 12, ""key_generation_ns"": 234000, ""loaded_history_keys"": 24, ""pending_history_keys"": 12, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 12, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 0}"
+expensive,unique,2000048,2,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 12, ""candidate_lookup_ns"": 9000, ""candidate_misses"": 12, ""computations"": 12, ""compute_ns"": 192140000, ""estimated_compute_cost_ns"": 15508272.29621494, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 12, ""history_flush_ns"": 0, ""history_load_ns"": 540100, ""history_lookup_update_ns"": 19800, ""history_recurrences"": 0, ""history_updates"": 12, ""key_generation_ns"": 296200, ""loaded_history_keys"": 36, ""pending_history_keys"": 12, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 12, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 0}"
+expensive,unique,43,0,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 12, ""candidate_lookup_ns"": 6800, ""candidate_misses"": 12, ""computations"": 12, ""compute_ns"": 177333700, ""estimated_compute_cost_ns"": 14561243.415061712, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 12, ""history_flush_ns"": 0, ""history_load_ns"": 440200, ""history_lookup_update_ns"": 15200, ""history_recurrences"": 0, ""history_updates"": 12, ""key_generation_ns"": 229800, ""loaded_history_keys"": 12, ""pending_history_keys"": 12, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 12, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 0}"
+expensive,unique,1000046,1,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 12, ""candidate_lookup_ns"": 6100, ""candidate_misses"": 12, ""computations"": 12, ""compute_ns"": 176823000, ""estimated_compute_cost_ns"": 14519931.022592003, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 12, ""history_flush_ns"": 0, ""history_load_ns"": 364700, ""history_lookup_update_ns"": 15000, ""history_recurrences"": 0, ""history_updates"": 12, ""key_generation_ns"": 204400, ""loaded_history_keys"": 24, ""pending_history_keys"": 12, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 12, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 0}"
+expensive,unique,2000049,2,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 12, ""candidate_lookup_ns"": 8600, ""candidate_misses"": 12, ""computations"": 12, ""compute_ns"": 175130600, ""estimated_compute_cost_ns"": 14781369.830777247, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 12, ""history_flush_ns"": 0, ""history_load_ns"": 512200, ""history_lookup_update_ns"": 19000, ""history_recurrences"": 0, ""history_updates"": 12, ""key_generation_ns"": 258200, ""loaded_history_keys"": 36, ""pending_history_keys"": 12, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 12, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 0}"
+expensive,unique,44,0,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 12, ""candidate_lookup_ns"": 10200, ""candidate_misses"": 12, ""computations"": 12, ""compute_ns"": 184215400, ""estimated_compute_cost_ns"": 14943763.505640656, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 12, ""history_flush_ns"": 0, ""history_load_ns"": 558600, ""history_lookup_update_ns"": 21900, ""history_recurrences"": 0, ""history_updates"": 12, ""key_generation_ns"": 324700, ""loaded_history_keys"": 12, ""pending_history_keys"": 12, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 12, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 0}"
+expensive,unique,1000047,1,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 12, ""candidate_lookup_ns"": 10800, ""candidate_misses"": 12, ""computations"": 12, ""compute_ns"": 197052600, ""estimated_compute_cost_ns"": 16057486.565238379, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 12, ""history_flush_ns"": 0, ""history_load_ns"": 339200, ""history_lookup_update_ns"": 23400, ""history_recurrences"": 0, ""history_updates"": 12, ""key_generation_ns"": 332600, ""loaded_history_keys"": 24, ""pending_history_keys"": 12, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 12, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 0}"
+expensive,unique,2000050,2,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 12, ""candidate_lookup_ns"": 7200, ""candidate_misses"": 12, ""computations"": 12, ""compute_ns"": 197694200, ""estimated_compute_cost_ns"": 16607918.434068484, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 12, ""history_flush_ns"": 0, ""history_load_ns"": 621100, ""history_lookup_update_ns"": 16300, ""history_recurrences"": 0, ""history_updates"": 12, ""key_generation_ns"": 256100, ""loaded_history_keys"": 36, ""pending_history_keys"": 12, ""persisted_keys"": 0, ""persistent_admissions"": 0, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 12, ""persistent_probes"": 0, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 0}"
+expensive,drift,42,0,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 7, ""candidate_lookup_ns"": 11000, ""candidate_misses"": 7, ""computations"": 7, ""compute_ns"": 112996000, ""estimated_compute_cost_ns"": 15435899.329280002, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 6914540.0, ""evictions"": 0, ""history_first_seen"": 7, ""history_flush_ns"": 0, ""history_load_ns"": 675900, ""history_lookup_update_ns"": 15900, ""history_recurrences"": 0, ""history_updates"": 7, ""key_generation_ns"": 272200, ""loaded_history_keys"": 7, ""pending_history_keys"": 7, ""persisted_keys"": 1, ""persistent_admissions"": 1, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 7, ""persistent_probes"": 0, ""persistent_write_ns"": 6572700, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 5}"
+expensive,drift,42,1,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 7, ""candidate_lookup_ns"": 10700, ""candidate_misses"": 7, ""computations"": 6, ""compute_ns"": 90715000, ""estimated_compute_cost_ns"": 15026013.049600001, ""estimated_lookup_cost_ns"": 1479496.9881600002, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 0, ""history_flush_ns"": 0, ""history_load_ns"": 542300, ""history_lookup_update_ns"": 16200, ""history_recurrences"": 7, ""history_updates"": 7, ""key_generation_ns"": 335300, ""loaded_history_keys"": 7, ""pending_history_keys"": 7, ""persisted_keys"": 1, ""persistent_admissions"": 0, ""persistent_hits"": 1, ""persistent_lookup_ns"": 7680900, ""persistent_misses"": 6, ""persistent_probe_skips"": 0, ""persistent_probes"": 7, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 6, ""recurrence_probes"": 7, ""requests"": 12, ""session_hits"": 5}"
+expensive,drift,42,2,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 7, ""candidate_lookup_ns"": 8300, ""candidate_misses"": 7, ""computations"": 6, ""compute_ns"": 90588200, ""estimated_compute_cost_ns"": 15034469.004800001, ""estimated_lookup_cost_ns"": 1265723.1577600003, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 0, ""history_flush_ns"": 0, ""history_load_ns"": 339500, ""history_lookup_update_ns"": 13400, ""history_recurrences"": 7, ""history_updates"": 7, ""key_generation_ns"": 228400, ""loaded_history_keys"": 7, ""pending_history_keys"": 7, ""persisted_keys"": 1, ""persistent_admissions"": 0, ""persistent_hits"": 1, ""persistent_lookup_ns"": 5642300, ""persistent_misses"": 6, ""persistent_probe_skips"": 0, ""persistent_probes"": 7, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 6, ""recurrence_probes"": 7, ""requests"": 12, ""session_hits"": 5}"
+expensive,drift,43,0,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 7, ""candidate_lookup_ns"": 10000, ""candidate_misses"": 7, ""computations"": 7, ""compute_ns"": 110801500, ""estimated_compute_cost_ns"": 15487321.111040004, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 6681360.0, ""evictions"": 0, ""history_first_seen"": 7, ""history_flush_ns"": 0, ""history_load_ns"": 454800, ""history_lookup_update_ns"": 10200, ""history_recurrences"": 0, ""history_updates"": 7, ""key_generation_ns"": 230600, ""loaded_history_keys"": 7, ""pending_history_keys"": 7, ""persisted_keys"": 1, ""persistent_admissions"": 1, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 7, ""persistent_probes"": 0, ""persistent_write_ns"": 5406800, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 5}"
+expensive,drift,43,1,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 7, ""candidate_lookup_ns"": 10200, ""candidate_misses"": 7, ""computations"": 6, ""compute_ns"": 86098300, ""estimated_compute_cost_ns"": 14301592.172800003, ""estimated_lookup_cost_ns"": 1379123.2281600002, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 0, ""history_flush_ns"": 0, ""history_load_ns"": 405500, ""history_lookup_update_ns"": 15500, ""history_recurrences"": 7, ""history_updates"": 7, ""key_generation_ns"": 271200, ""loaded_history_keys"": 7, ""pending_history_keys"": 7, ""persisted_keys"": 1, ""persistent_admissions"": 0, ""persistent_hits"": 1, ""persistent_lookup_ns"": 6943100, ""persistent_misses"": 6, ""persistent_probe_skips"": 0, ""persistent_probes"": 7, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 6, ""recurrence_probes"": 7, ""requests"": 12, ""session_hits"": 5}"
+expensive,drift,43,2,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 7, ""candidate_lookup_ns"": 11200, ""candidate_misses"": 7, ""computations"": 6, ""compute_ns"": 85979300, ""estimated_compute_cost_ns"": 14352474.105600001, ""estimated_lookup_cost_ns"": 1341264.8, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 0, ""history_flush_ns"": 0, ""history_load_ns"": 528200, ""history_lookup_update_ns"": 15700, ""history_recurrences"": 7, ""history_updates"": 7, ""key_generation_ns"": 299400, ""loaded_history_keys"": 7, ""pending_history_keys"": 7, ""persisted_keys"": 1, ""persistent_admissions"": 0, ""persistent_hits"": 1, ""persistent_lookup_ns"": 6751900, ""persistent_misses"": 6, ""persistent_probe_skips"": 0, ""persistent_probes"": 7, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 6, ""recurrence_probes"": 7, ""requests"": 12, ""session_hits"": 5}"
+expensive,drift,44,0,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 7, ""candidate_lookup_ns"": 11100, ""candidate_misses"": 7, ""computations"": 7, ""compute_ns"": 101467600, ""estimated_compute_cost_ns"": 14324355.589120002, ""estimated_lookup_cost_ns"": 3000000.0, ""estimated_write_cost_ns"": 6854080.0, ""evictions"": 0, ""history_first_seen"": 7, ""history_flush_ns"": 0, ""history_load_ns"": 624300, ""history_lookup_update_ns"": 10800, ""history_recurrences"": 0, ""history_updates"": 7, ""key_generation_ns"": 279200, ""loaded_history_keys"": 7, ""pending_history_keys"": 7, ""persisted_keys"": 1, ""persistent_admissions"": 1, ""persistent_hits"": 0, ""persistent_lookup_ns"": 0, ""persistent_misses"": 0, ""persistent_probe_skips"": 7, ""persistent_probes"": 0, ""persistent_write_ns"": 6270400, ""recurrence_probe_misses"": 0, ""recurrence_probes"": 0, ""requests"": 12, ""session_hits"": 5}"
+expensive,drift,44,1,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 7, ""candidate_lookup_ns"": 11400, ""candidate_misses"": 7, ""computations"": 6, ""compute_ns"": 89737700, ""estimated_compute_cost_ns"": 14735722.540800001, ""estimated_lookup_cost_ns"": 1305198.8774400004, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 0, ""history_flush_ns"": 0, ""history_load_ns"": 436800, ""history_lookup_update_ns"": 15100, ""history_recurrences"": 7, ""history_updates"": 7, ""key_generation_ns"": 287600, ""loaded_history_keys"": 7, ""pending_history_keys"": 7, ""persisted_keys"": 1, ""persistent_admissions"": 0, ""persistent_hits"": 1, ""persistent_lookup_ns"": 6337900, ""persistent_misses"": 6, ""persistent_probe_skips"": 0, ""persistent_probes"": 7, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 6, ""recurrence_probes"": 7, ""requests"": 12, ""session_hits"": 5}"
+expensive,drift,44,2,ca_acs_v6_recurrence_aware,"{""admission_skips"": 0, ""candidate_entries"": 7, ""candidate_lookup_ns"": 9300, ""candidate_misses"": 7, ""computations"": 6, ""compute_ns"": 112349000, ""estimated_compute_cost_ns"": 19067647.129600003, ""estimated_lookup_cost_ns"": 1417165.4771200002, ""estimated_write_cost_ns"": 7000000.0, ""evictions"": 0, ""history_first_seen"": 0, ""history_flush_ns"": 0, ""history_load_ns"": 328500, ""history_lookup_update_ns"": 15900, ""history_recurrences"": 7, ""history_updates"": 7, ""key_generation_ns"": 257800, ""loaded_history_keys"": 7, ""pending_history_keys"": 7, ""persisted_keys"": 1, ""persistent_admissions"": 0, ""persistent_hits"": 1, ""persistent_lookup_ns"": 6413200, ""persistent_misses"": 6, ""persistent_probe_skips"": 0, ""persistent_probes"": 7, ""persistent_write_ns"": 0, ""recurrence_probe_misses"": 6, ""recurrence_probes"": 7, ""requests"": 12, ""session_hits"": 5}"
