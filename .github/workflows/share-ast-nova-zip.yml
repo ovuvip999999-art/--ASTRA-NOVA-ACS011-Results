@@ -1,0 +1,28 @@
+name: Share ASTRA-NOVA source ZIP
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Verify source archive
+        run: |
+          test -s ASTRA-NOVA.zip
+          unzip -t ASTRA-NOVA.zip
+
+      - name: Publish temporary download artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: astra-nova-source-zip
+          path: ASTRA-NOVA.zip
+          if-no-files-found: error
+          retention-days: 1
